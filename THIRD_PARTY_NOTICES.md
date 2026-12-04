@@ -1,6 +1,6 @@
 # Third-party notices and data provenance
 
-This review applies to the local candidate release. Project-authored code awaits a license decision. Upstream terms apply to third-party material and are distinct from project-authored analysis and data products.
+This review applies to the author-approved numeric release. The MIT grant covers only original project code that the author can license. Upstream terms apply to third-party material. Research data and the manuscript remain outside the code license. [License scope](LICENSE_SCOPE.md)
 
 ## Upstream pins
 
@@ -13,13 +13,13 @@ This review applies to the local candidate release. Project-authored code awaits
 
 The repository-level MIT and Apache-2.0 grants apply within each upstream grant's scope and require preserving notices when redistributing covered material. The RTLRepairBench notice explicitly separates repository authors' work from inherited data and hosted model artifacts. Its MG-Verilog and RTLLM historical references do not extend a blanket grant to per-item source material. The upstream package-level terms and source paths were checked against the pinned commits. A per-design redistribution review for inherited specifications, RTL, and testbenches remains open.
 
-The candidate release bundles numerical summaries, archived log probabilities, benchmark IDs and labels, derived audit classifications, code, and the exact upstream attribution files. It provides a source manifest with path and SHA-256 per blob, and case-level records with source, task, label, and oracle file digests. The optional fetcher writes third-party files to an ignored local directory. [Immutable input manifest](data/manifests/upstream_sources.json) · [Audited case provenance](results/audit/audited_cases.json)
+The numeric release bundles numerical summaries, archived log probabilities, benchmark IDs and labels, derived audit classifications, code, and the exact upstream attribution files. It provides a source manifest with path and SHA-256 per blob, and case-level records with source, task, label, and oracle file digests. The optional fetcher writes third-party files to an ignored local directory. [Immutable input manifest](data/manifests/upstream_sources.json) · [Audited case provenance](results/audit/audited_cases.json)
 
 ## Model requests, responses and logs
 
 The request bodies embed the upstream specifications, demonstrations and RTL. Their roster, fixed settings, payload digests and original reply digests are included. The bodies are reconstructed from verified upstream bytes into a local ignored directory. Raw API responses, including provider IDs, response text beyond numeric extraction, and operational metadata remain in the private evidence. Historical account-specific API permissions and authorization text are absent from the candidate release. The numeric export stores exact A/B scores, failure status and censor diagnostics. It preserves no candidate inference trace or other provider text.
 
-The OpenAI Services Agreement addresses ownership of inputs and assignment of OpenAI's interest in outputs, subject to the applicable agreement and law. That provision does not grant rights in embedded third-party materials. The service agreement and sharing policy were reviewed as published. The account-specific agreement and raw-response release scope still require review before any broader release. The numeric analysis remains attributable to outputs from the OpenAI model identified in the experiment records. [OpenAI Services Agreement](https://openai.com/policies/business-terms/) · [Sharing and publication policy](https://openai.com/policies/sharing-publication-policy/)
+The OpenAI Services Agreement addresses ownership of inputs and assignment of OpenAI's interest in outputs, subject to the applicable agreement and law. That provision does not grant rights in embedded third-party materials. The service agreement and sharing policy were reviewed as published. Any broader release of raw responses requires a separate rights and privacy review and the author's approval. The numeric analysis remains attributable to outputs from the OpenAI model identified in the experiment records. [OpenAI Services Agreement](https://openai.com/policies/business-terms/) · [Sharing and publication policy](https://openai.com/policies/sharing-publication-policy/)
 
 Raw simulator logs and the upstream-dependent targeted fixture stay with the private archive. Simulator summaries retain outcomes, mismatch and sample counts, oracle source references and hashes. The log index preserves all available original file hashes without copying simulator paths or source text. [Simulation evidence index](data/manifests/simulation_evidence.csv)
 

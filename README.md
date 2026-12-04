@@ -51,7 +51,7 @@ Install Python 3.12 and run the following from the repository root. Both analysi
     python -m pip install -r requirements.txt
     sha256sum -c --quiet SHA256SUMS
 
-**Level 1** rebuilds the paper statistics, all three LaTeX tables, and the vector prior-sensitivity figure in build/paper.
+**Level 1** rebuilds the paper statistics, all three LaTeX tables, and the vector prior-sensitivity and raw log-odds figures in build/paper. The log-odds figure marks the four distinct CC cutoffs and the seven Correct judgments whose classifications changed.
 
     python scripts/reproduce_paper.py
 
@@ -78,7 +78,7 @@ The economic decision experiments are supplementary and outside the five-page ma
 
 ## Data rights and limitations
 
-The package contains extracted numeric log probabilities, labels, outcomes, and evidence digests. Third-party RTL and testbenches, literal request bodies, raw provider responses and private operational records remain in their source locations or the private archive. The frozen commit manifest supports verified retrieval, and holders of the original handoff ZIP can independently verify score extraction against its saved responses. The project-code license is awaiting the author's selection. [Third-party notices](THIRD_PARTY_NOTICES.md)
+The package contains extracted numeric log probabilities, labels, outcomes, and evidence digests. Third-party RTL and testbenches, literal request bodies, raw provider responses and private operational records remain in their source locations or the private archive. The frozen commit manifest supports verified retrieval, and holders of the original handoff ZIP can independently verify score extraction against its saved responses. Original project code is MIT-licensed within the author's grant. Third-party materials and study data retain their applicable terms. [License scope](LICENSE_SCOPE.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 The results concern one model and benchmark, four fixed prompts, and 28 observed final-test families. Testbench labels are limited to tested behavior. Public benchmark pretraining exposure remains unknown, and top-K truncation and the complete-pair filter can affect absolute performance. Blank RTL may itself warrant a Buggy label, so content-free references can reflect the removed implementation as well as its context. This analysis measures decision behavior under the benchmark's balanced prevalence.
 

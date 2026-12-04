@@ -58,6 +58,12 @@ def verify_paper(output):
     compare_csv(tables / "per_prompt_metrics.csv", expected / "per_prompt_metrics.csv")
     compare_csv(tables / "bootstrap_summary.csv", ROOT / "analysis/bootstrap/bootstrap_summary.csv")
     compare_csv(tables / "prior_sensitivity.csv", ROOT / "paper/prior_sensitivity.csv")
+    archived = ROOT / "analysis/prompt_robustness/cc_threshold_diagnostics.csv"
+    with (tables / "cc_thresholds.csv").open(newline="") as actual, archived.open(newline="") as reference:
+        for a, b in zip(csv.DictReader(actual), csv.DictReader(reference), strict=True):
+            for column in ("prompt", "cc_log_odds_cutoff", "correct_between", "buggy_between"):
+                compare_value(a[column], b[column], f"threshold {a['prompt']} {column}")
+            compare_value(a["q_cf"], b["cc_raw_probability_cutoff"], f"threshold {a['prompt']} q_cf")
     for name in ("methods.tex", "main_results.tex", "inference.tex"):
         if (tables / name).read_bytes() != (ROOT / "paper" / name).read_bytes():
             raise ValueError(f"Paper table drift: {name}")

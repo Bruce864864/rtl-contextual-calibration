@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this repository, please cite the UCLA course research project."
 title: "Calibrate Before Review: Evaluating LLM Reliability and Calibration in RTL Bug Detection"
 type: software
+license: MIT
 authors:
   - family-names: Li
     given-names: Yuyao

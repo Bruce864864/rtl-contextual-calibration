@@ -8,7 +8,7 @@ Verification used a new Git clone with a fresh Python virtual environment on Lin
 | --- | --- |
 | python -m pip check | No broken dependency requirements |
 | sha256sum -c --quiet SHA256SUMS | All listed release files matched |
-| PYTHONPATH=src:scripts python -m unittest discover -s tests -v | 16 tests passed |
+| PYTHONPATH=src:scripts python -m unittest discover -s tests -v | 17 tests passed |
 | python scripts/reproduce_paper.py | Regenerated paper estimates, three LaTeX tables and prior-sensitivity figure |
 | python scripts/reproduce_full_analysis.py | Regenerated and compared full offline outputs, including all 10,000 bootstrap draws, 288 per-prompt cost scenarios, risk–coverage curves, reliability bins, and prior-sensitivity rows |
 | python scripts/audit_release.py | Scanned tracked files and Git objects for secrets, private email addresses, local paths, and restricted paths |

@@ -7,7 +7,9 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 
-from report_analysis import complete_case_matrix, read_csv
+import numpy as np
+from calibration import log_odds_of_mean
+from report_analysis import complete_case_matrix, load_inputs, read_csv
 from rerun_api import estimate_stage
 from verification import read_json
 
@@ -49,6 +51,14 @@ class RepositoryTests(unittest.TestCase):
         y, pairs, families, scores = complete_case_matrix(final)
         self.assertEqual((scores.shape, len(set(pairs)), len(set(families))), ((118, 4), 59, 28))
         self.assertEqual(Counter(y), {False: 59, True: 59})
+
+    def test_log_odds_figure_uses_four_frozen_thresholds(self):
+        _, _, references, _, truth, _, _, scores, *_ = load_inputs()
+        cutoffs = log_odds_of_mean(references, axis=0)
+        self.assertTrue(np.all(np.diff(np.sort(cutoffs)) > 0))
+        changed = (scores > 0) & (scores <= cutoffs)
+        self.assertEqual(changed[~truth].sum(axis=0).tolist(), [2, 1, 2, 2])
+        self.assertEqual(changed[truth].sum(axis=0).tolist(), [0, 0, 0, 0])
 
     def test_frozen_supervised_and_implementation_digests(self):
         protocol = read_json(ROOT / "configs/frozen_analysis_protocol.json")

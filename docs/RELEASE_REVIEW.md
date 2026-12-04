@@ -1,16 +1,16 @@
 # Publication review
 
-The delivery is the candidate local repository. Its original project-code license and publication settings are pending the author's approval. Answer these together before creating or pushing a GitHub repository.
+The author approved a public release of the numeric research archive under the authenticated personal GitHub account. Both the GitHub connector and the command-line identity check identified Bruce864864.
 
-| Decision | State |
+| Decision | Approved value |
 | --- | --- |
-| GitHub owner | Pending |
-| Repository name | Proposed rtl-contextual-calibration |
-| Repository visibility | Pending |
-| License for original code | MIT proposed, pending |
-| Public data scope | Numeric candidate release proposed. Expanded raw data requires rights and privacy review. |
-| Paper inclusion | Pending author approval |
+| GitHub owner | Bruce864864 |
+| Repository name | rtl-contextual-calibration |
+| Visibility | Public |
+| Original project code | MIT, limited to code the author can license |
+| Public data | Numeric candidate release with exact A/B scores, labels, predictions, analyses and provenance |
+| Manuscript | Released separately from the numeric records while course-specific conditions are checked |
 
-On approval, use the specified owner, name and visibility. Confirm the actual GitHub installation has write access to that repository, push the reviewed branch to main, and inspect the remote README, paths, permissions and offline workflow. Publish a tag such as v1.0.0 only for the audited paper-aligned revision. Update the paper with the actual repository URL once it is accessible.
+The public corpus uses processed numeric tables, study metadata and provenance. Full provider responses and payloads, third-party RTL and testbenches, and private operations records remain outside the distribution. The original private archive verification script stays available. Source and license notices are tracked alongside the data manifest. [License scope](../LICENSE_SCOPE.md) · [Third-party notices](../THIRD_PARTY_NOTICES.md)
 
-The archived model identifier and prices are historical. Neither local preparation nor a permissions check submits a model request or implies a GitHub write.
+See the [reproducibility report](../REPRODUCIBILITY_REPORT.md) for verified release checks and the [paper directory](../paper/) for the manuscript status.

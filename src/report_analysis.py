@@ -15,6 +15,8 @@ from calibration import (
     fit_supervised, log_odds_of_mean, nll, pair_indices, prior_shift,
 )
 
+from paper_figures import plot_log_odds
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "processed"
 CONFIGS = ROOT / "configs"
@@ -233,10 +235,11 @@ def reproduce(output):
                for k in prompt_metrics[0]},
         ))
 
-    q_cf = expit(log_odds_of_mean(refs, axis=0))
+    cc_cutoffs = log_odds_of_mean(refs, axis=0)
+    q_cf = expit(cc_cutoffs)
     flips = (methods["M0"] > 0) & (methods["M1"] <= 0)
     threshold_rows = [
-        dict(prompt=p, q_cf=float(q), correct_between=int((flips[:, j] & ~y).sum()),
+        dict(prompt=p, q_cf=float(q), cc_log_odds_cutoff=float(cc_cutoffs[j]), correct_between=int((flips[:, j] & ~y).sum()),
              buggy_between=int((flips[:, j] & y).sum()))
         for j, (p, q) in enumerate(zip(PROMPTS, q_cf, strict=True))
     ]
@@ -287,5 +290,6 @@ def reproduce(output):
     write_json(tables / "supplemental_results.json", supplemental)
     paper_tables(tables, metrics, bootstrap_rows)
     plot_prior(figures, prior_rows)
+    plot_log_odds(figures, y, scores, cc_cutoffs)
     print(f"Reproduced {len(np.unique(pairs))} pairs, {len(y)} RTLs, "
           f"{len(np.unique(families))} families, and {n_boot:,} paired bootstrap replicates.")
