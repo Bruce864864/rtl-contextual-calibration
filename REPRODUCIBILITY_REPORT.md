@@ -40,4 +40,7 @@ The local audit covered the tracked snapshot, commit history, and other local Gi
 
 The author approved the public numeric release under Bruce864864 and the MIT license for eligible original code. GitHub confirmed public visibility. The workflow checks the file manifest, the offline unit tests, and reproduction of the paper statistics. [Repository](https://github.com/Bruce864864/rtl-contextual-calibration)
 
+
+An unauthenticated clone of published revision 13e8b485f68603fd19ab48570cdf3e33e84a9241 reproduced the paper results and the full analysis after installing the declared dependencies in a new virtual environment. All 17 tests passed. File integrity, Git history, and sensitive-file checks passed. The verification run also matched all 836 original response digests and stored exact scores or missing-candidate status against the private handoff. GitHub Actions completed its hosted checksum, unit-test, and paper-reproduction checks for that revision. [Hosted verification run](https://github.com/Bruce864864/rtl-contextual-calibration/actions/runs/47281870871)
+
 No API calls were made to the model. The optional model runner's default budget preflight was tested locally, including an insufficient-budget failure. Its paid branch was not executed against the provider. Withheld raw model bodies, third-party HDL and specifications, private approvals, full simulator logs, and the paper remain outside the candidate release. Exact reproduction of the study statistics uses the bundled numerical export.
