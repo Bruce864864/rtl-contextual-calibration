@@ -77,7 +77,7 @@ def complete_case_matrix(rows, *, include_case_ids=False):
     return (*result, np.array(sorted(retained))) if include_case_ids else result
 
 
-def bootstrap(y, families, scores, methods, replicates, seed, prior):
+def family_bootstrap(y, families, scores, methods, replicates, seed, prior):
     """Use within-family weights, equivalent to copying all rows of each sampled family."""
     unique_families, inverse = np.unique(families, return_inverse=True)
     n_families = len(unique_families)
@@ -118,7 +118,7 @@ def bootstrap(y, families, scores, methods, replicates, seed, prior):
         baseline = statistics(raw)
         for method, values in replicate_scores.items():
             samples[method][start:stop] = statistics(values) - baseline
-    return {m: np.quantile(values, [0.025, 0.975], axis=0).T for m, values in samples.items()}
+    return unique_families, counts, samples
 
 
 def paper_tables(directory, metrics, intervals):
@@ -263,7 +263,8 @@ def reproduce(output):
         prior_rows.append(dict(assumed_buggy_prevalence=assumed, true_buggy_prevalence=float(y.mean()),
                                correct=correct, n=scores.size, accuracy=correct / scores.size))
     n_boot = protocol["bootstrap"]["replicates"]
-    intervals = bootstrap(y, families, scores, methods, n_boot, protocol["bootstrap"]["seed"], prior)
+    _, _, samples = family_bootstrap(y, families, scores, methods, n_boot, protocol["bootstrap"]["seed"], prior)
+    intervals = {m: np.quantile(values, [0.025, 0.975], axis=0).T for m, values in samples.items()}
     bootstrap_rows = []
     base = metrics[0]
     for row in metrics:
