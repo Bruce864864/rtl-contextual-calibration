@@ -1,0 +1,19 @@
+{
+  "id": "rtl-calibration-pilot-stop-policy-v2",
+  "scope": "Continuing the already frozen RTL Pilot; requests pilot-057 through pilot-140 only",
+  "previous_policy": "Stop on any exact candidate extraction failure, protocol error or budget gate. The completed reference gate required 12/12 exact A/B references.",
+  "revision_reason": "The first run stopped at pilot-056. Its completed HTTP 200 response contained generated B with observed B logprob -0.000031. Literal A was outside its top-20 candidate list. The user identified this as candidate truncation and approved continuing.",
+  "isolated_missing_candidate": "Persist full raw body, generated label, actual candidate score, and missing candidate identifier. Leave exact d and probabilities absent. Do not resend. Continue to the next frozen request.",
+  "isolated_invalid_answer_or_refusal": "Persist full raw body and outcome. Do not resend. Continue to the next frozen request.",
+  "hard_stop": [
+    "Authentication, access, quota exhaustion, unsupported parameters or unexpected served model or changed echoed frozen parameter",
+    "Two consecutive transient API or response schema failures (operational definition of systemic failure)",
+    "Frozen request/hash/identity mismatch, missing or inconsistent required token usage on a completed reply, or other integrity failure",
+    "Next conservative budget reservation would put cumulative accrued estimate above US$1.00"
+  ],
+  "metrics": "Generated labels, exact paired candidates, and conditional Top-20 bounds are separate. Primary calibration is restricted to complete design pairs with exact candidates across all four prompts.",
+  "total_attempt_limit": 140,
+  "retry_limit": 0,
+  "currency": "USD",
+  "cumulative_local_estimate_cap": 1.0
+}

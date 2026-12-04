@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the UCLA course research project."
+title: "Calibrate Before Review: Evaluating LLM Reliability and Calibration in RTL Bug Detection"
+type: software
+authors:
+  - family-names: Li
+    given-names: Yuyao
+    affiliation: University of California, Los Angeles
+preferred-citation:
+  type: report
+  title: "Calibrate Before Review: Evaluating LLM Reliability and Calibration in RTL Bug Detection"
+  authors:
+    - family-names: Li
+      given-names: Yuyao
+      affiliation: University of California, Los Angeles
+  institution:
+    name: University of California, Los Angeles
+  year: 2026
+  notes: "STATS 211 course research report"

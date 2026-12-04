@@ -1,0 +1,14 @@
+{
+  "status": "stopped",
+  "started_at_utc": "2026-11-26T03:16:38.581+00:00",
+  "model": "gpt-6.1-terra",
+  "cap_usd": 1.0,
+  "planned_requests": 140,
+  "max_retries": 0,
+  "stop_reason": "missing_ab_candidate",
+  "verified_requests": 140,
+  "stopped_at": 56,
+  "error_type": "CandidateExtraction",
+  "finished_at_utc": "2026-11-26T03:17:36.066+00:00",
+  "attempts": 56
+}

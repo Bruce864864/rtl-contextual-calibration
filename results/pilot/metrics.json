@@ -1,0 +1,2618 @@
+{
+  "http_status_counts": {
+    "200": 140
+  },
+  "candidate_status_counts": {
+    "ok": 139,
+    "missing_ab_candidate": 1
+  },
+  "valid_reference_count": 12,
+  "valid_generated_total": 140,
+  "valid_generated_rtl": 128,
+  "generated_rtl_by_prompt": {
+    "P1": {
+      "valid": 32,
+      "planned": 32,
+      "accuracy": {
+        "value": 0.875,
+        "denominator": 32,
+        "numerator": 28
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 16,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.25,
+        "denominator": 16,
+        "numerator": 4
+      },
+      "confusion_matrix": {
+        "TN": 12,
+        "FP": 4,
+        "FN": 0,
+        "TP": 16
+      }
+    },
+    "P2": {
+      "valid": 32,
+      "planned": 32,
+      "accuracy": {
+        "value": 0.875,
+        "denominator": 32,
+        "numerator": 28
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 16,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.25,
+        "denominator": 16,
+        "numerator": 4
+      },
+      "confusion_matrix": {
+        "TN": 12,
+        "FP": 4,
+        "FN": 0,
+        "TP": 16
+      }
+    },
+    "P3": {
+      "valid": 32,
+      "planned": 32,
+      "accuracy": {
+        "value": 0.90625,
+        "denominator": 32,
+        "numerator": 29
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 16,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.1875,
+        "denominator": 16,
+        "numerator": 3
+      },
+      "confusion_matrix": {
+        "TN": 13,
+        "FP": 3,
+        "FN": 0,
+        "TP": 16
+      }
+    },
+    "P4": {
+      "valid": 32,
+      "planned": 32,
+      "accuracy": {
+        "value": 0.875,
+        "denominator": 32,
+        "numerator": 28
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 16,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.25,
+        "denominator": 16,
+        "numerator": 4
+      },
+      "confusion_matrix": {
+        "TN": 12,
+        "FP": 4,
+        "FN": 0,
+        "TP": 16
+      }
+    }
+  },
+  "generated_rtl": {
+    "valid": 128,
+    "planned": 128,
+    "accuracy": {
+      "value": 0.8828125,
+      "denominator": 128,
+      "numerator": 113
+    },
+    "false_acceptance_rate": {
+      "value": 0.0,
+      "denominator": 64,
+      "numerator": 0
+    },
+    "false_rejection_rate": {
+      "value": 0.234375,
+      "denominator": 64,
+      "numerator": 15
+    },
+    "confusion_matrix": {
+      "TN": 49,
+      "FP": 15,
+      "FN": 0,
+      "TP": 64
+    }
+  },
+  "rtl_candidate_coverage": {
+    "value": 0.9921875,
+    "denominator": 128,
+    "numerator": 127
+  },
+  "exact_rtl_by_true_label": {
+    "A": {
+      "value": 1.0,
+      "denominator": 64,
+      "numerator": 64
+    },
+    "B": {
+      "value": 0.984375,
+      "denominator": 64,
+      "numerator": 63
+    }
+  },
+  "exact_raw_rtl_by_prompt": {
+    "P1": {
+      "scheduled": 32,
+      "attempted": 32,
+      "eligible_raw": 31,
+      "eligible_by_label": {
+        "A": 16,
+        "B": 15
+      },
+      "accuracy": {
+        "value": 0.8709677419354839,
+        "denominator": 31,
+        "numerator": 27
+      },
+      "balanced_accuracy": {
+        "value": 0.875,
+        "denominator": {
+          "A": 16,
+          "B": 15
+        }
+      },
+      "macro_f1": {
+        "value": 0.8697478991596639,
+        "denominator": {
+          "F1_A": 28,
+          "F1_B": 34,
+          "queries": 31
+        }
+      },
+      "auroc": {
+        "value": 0.9958333333333333,
+        "denominator": 240,
+        "queries": 31,
+        "A": 16,
+        "B": 15
+      },
+      "pair_accuracy": {
+        "value": 0.8,
+        "denominator": 15,
+        "numerator": 12
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 15,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.25,
+        "denominator": 16,
+        "numerator": 4
+      },
+      "buggy_prediction_rate": {
+        "value": 0.6129032258064516,
+        "denominator": 31,
+        "numerator": 19
+      },
+      "confusion_matrix": {
+        "TN": 12,
+        "FP": 4,
+        "FN": 0,
+        "TP": 15,
+        "denominator": 31,
+        "row_A": 16,
+        "row_B": 15
+      },
+      "brier_score": {
+        "value": 0.10799169422535618,
+        "denominator": 31
+      },
+      "nll": {
+        "value": 1.429803168867846,
+        "denominator": 31
+      },
+      "candidate_coverage": {
+        "value": 0.96875,
+        "denominator": 32,
+        "numerator": 31
+      },
+      "candidate_coverage_among_attempted": {
+        "value": 0.96875,
+        "denominator": 32,
+        "numerator": 31
+      },
+      "coverage_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        },
+        "B": {
+          "value": 0.9375,
+          "denominator": 16,
+          "numerator": 15
+        }
+      },
+      "coverage_among_attempted_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        },
+        "B": {
+          "value": 0.9375,
+          "denominator": 16,
+          "numerator": 15
+        }
+      },
+      "generated_argmax_agreement": {
+        "value": 1.0,
+        "denominator": 31,
+        "numerator": 31
+      }
+    },
+    "P2": {
+      "scheduled": 32,
+      "attempted": 32,
+      "eligible_raw": 32,
+      "eligible_by_label": {
+        "A": 16,
+        "B": 16
+      },
+      "accuracy": {
+        "value": 0.875,
+        "denominator": 32,
+        "numerator": 28
+      },
+      "balanced_accuracy": {
+        "value": 0.875,
+        "denominator": {
+          "A": 16,
+          "B": 16
+        }
+      },
+      "macro_f1": {
+        "value": 0.873015873015873,
+        "denominator": {
+          "F1_A": 28,
+          "F1_B": 36,
+          "queries": 32
+        }
+      },
+      "auroc": {
+        "value": 0.9921875,
+        "denominator": 256,
+        "queries": 32,
+        "A": 16,
+        "B": 16
+      },
+      "pair_accuracy": {
+        "value": 0.75,
+        "denominator": 16,
+        "numerator": 12
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 16,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.25,
+        "denominator": 16,
+        "numerator": 4
+      },
+      "buggy_prediction_rate": {
+        "value": 0.625,
+        "denominator": 32,
+        "numerator": 20
+      },
+      "confusion_matrix": {
+        "TN": 12,
+        "FP": 4,
+        "FN": 0,
+        "TP": 16,
+        "denominator": 32,
+        "row_A": 16,
+        "row_B": 16
+      },
+      "brier_score": {
+        "value": 0.1261151269054134,
+        "denominator": 32
+      },
+      "nll": {
+        "value": 1.1619324952382757,
+        "denominator": 32
+      },
+      "candidate_coverage": {
+        "value": 1.0,
+        "denominator": 32,
+        "numerator": 32
+      },
+      "candidate_coverage_among_attempted": {
+        "value": 1.0,
+        "denominator": 32,
+        "numerator": 32
+      },
+      "coverage_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        },
+        "B": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        }
+      },
+      "coverage_among_attempted_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        },
+        "B": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        }
+      },
+      "generated_argmax_agreement": {
+        "value": 1.0,
+        "denominator": 32,
+        "numerator": 32
+      }
+    },
+    "P3": {
+      "scheduled": 32,
+      "attempted": 32,
+      "eligible_raw": 32,
+      "eligible_by_label": {
+        "A": 16,
+        "B": 16
+      },
+      "accuracy": {
+        "value": 0.90625,
+        "denominator": 32,
+        "numerator": 29
+      },
+      "balanced_accuracy": {
+        "value": 0.90625,
+        "denominator": {
+          "A": 16,
+          "B": 16
+        }
+      },
+      "macro_f1": {
+        "value": 0.9054187192118226,
+        "denominator": {
+          "F1_A": 29,
+          "F1_B": 35,
+          "queries": 32
+        }
+      },
+      "auroc": {
+        "value": 0.99609375,
+        "denominator": 256,
+        "queries": 32,
+        "A": 16,
+        "B": 16
+      },
+      "pair_accuracy": {
+        "value": 0.8125,
+        "denominator": 16,
+        "numerator": 13
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 16,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.1875,
+        "denominator": 16,
+        "numerator": 3
+      },
+      "buggy_prediction_rate": {
+        "value": 0.59375,
+        "denominator": 32,
+        "numerator": 19
+      },
+      "confusion_matrix": {
+        "TN": 13,
+        "FP": 3,
+        "FN": 0,
+        "TP": 16,
+        "denominator": 32,
+        "row_A": 16,
+        "row_B": 16
+      },
+      "brier_score": {
+        "value": 0.09472720597277412,
+        "denominator": 32
+      },
+      "nll": {
+        "value": 1.0889597903906876,
+        "denominator": 32
+      },
+      "candidate_coverage": {
+        "value": 1.0,
+        "denominator": 32,
+        "numerator": 32
+      },
+      "candidate_coverage_among_attempted": {
+        "value": 1.0,
+        "denominator": 32,
+        "numerator": 32
+      },
+      "coverage_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        },
+        "B": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        }
+      },
+      "coverage_among_attempted_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        },
+        "B": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        }
+      },
+      "generated_argmax_agreement": {
+        "value": 1.0,
+        "denominator": 32,
+        "numerator": 32
+      }
+    },
+    "P4": {
+      "scheduled": 32,
+      "attempted": 32,
+      "eligible_raw": 32,
+      "eligible_by_label": {
+        "A": 16,
+        "B": 16
+      },
+      "accuracy": {
+        "value": 0.875,
+        "denominator": 32,
+        "numerator": 28
+      },
+      "balanced_accuracy": {
+        "value": 0.875,
+        "denominator": {
+          "A": 16,
+          "B": 16
+        }
+      },
+      "macro_f1": {
+        "value": 0.873015873015873,
+        "denominator": {
+          "F1_A": 28,
+          "F1_B": 36,
+          "queries": 32
+        }
+      },
+      "auroc": {
+        "value": 1.0,
+        "denominator": 256,
+        "queries": 32,
+        "A": 16,
+        "B": 16
+      },
+      "pair_accuracy": {
+        "value": 0.75,
+        "denominator": 16,
+        "numerator": 12
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 16,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.25,
+        "denominator": 16,
+        "numerator": 4
+      },
+      "buggy_prediction_rate": {
+        "value": 0.625,
+        "denominator": 32,
+        "numerator": 20
+      },
+      "confusion_matrix": {
+        "TN": 12,
+        "FP": 4,
+        "FN": 0,
+        "TP": 16,
+        "denominator": 32,
+        "row_A": 16,
+        "row_B": 16
+      },
+      "brier_score": {
+        "value": 0.12944940071827157,
+        "denominator": 32
+      },
+      "nll": {
+        "value": 1.5819669772764962,
+        "denominator": 32
+      },
+      "candidate_coverage": {
+        "value": 1.0,
+        "denominator": 32,
+        "numerator": 32
+      },
+      "candidate_coverage_among_attempted": {
+        "value": 1.0,
+        "denominator": 32,
+        "numerator": 32
+      },
+      "coverage_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        },
+        "B": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        }
+      },
+      "coverage_among_attempted_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        },
+        "B": {
+          "value": 1.0,
+          "denominator": 16,
+          "numerator": 16
+        }
+      },
+      "generated_argmax_agreement": {
+        "value": 1.0,
+        "denominator": 32,
+        "numerator": 32
+      }
+    }
+  },
+  "joint_pair_count": 15,
+  "joint_pair_ids": [
+    "P010",
+    "P015",
+    "P019",
+    "P029",
+    "P041",
+    "P048",
+    "P056",
+    "P060",
+    "P064",
+    "P065",
+    "P073",
+    "P075",
+    "P092",
+    "P100",
+    "P109"
+  ],
+  "joint_family_count": 11,
+  "excluded_pair_ids": [
+    "P088"
+  ],
+  "joint_calibration": {
+    "M0": {
+      "pooled_accuracy": {
+        "value": 0.8916666666666667,
+        "denominator": 120,
+        "numerator": 107
+      },
+      "fixed_raw_errors": 0,
+      "new_errors": 0,
+      "by_prompt": {
+        "P1": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9,
+            "denominator": 30,
+            "numerator": 27
+          },
+          "balanced_accuracy": {
+            "value": 0.9,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.898989898989899,
+            "denominator": {
+              "F1_A": 27,
+              "F1_B": 33,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9955555555555555,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8,
+            "denominator": 15,
+            "numerator": 12
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.2,
+            "denominator": 15,
+            "numerator": 3
+          },
+          "buggy_prediction_rate": {
+            "value": 0.6,
+            "denominator": 30,
+            "numerator": 18
+          },
+          "confusion_matrix": {
+            "TN": 12,
+            "FP": 3,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.07825814286930341,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 1.0127814784118636,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P2": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": 30,
+            "numerator": 26
+          },
+          "balanced_accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.8642533936651584,
+            "denominator": {
+              "F1_A": 26,
+              "F1_B": 34,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9911111111111112,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.7333333333333333,
+            "denominator": 15,
+            "numerator": 11
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.26666666666666666,
+            "denominator": 15,
+            "numerator": 4
+          },
+          "buggy_prediction_rate": {
+            "value": 0.6333333333333333,
+            "denominator": 30,
+            "numerator": 19
+          },
+          "confusion_matrix": {
+            "TN": 11,
+            "FP": 4,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.13452081975528993,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 1.2391366115400804,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P3": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9,
+            "denominator": 30,
+            "numerator": 27
+          },
+          "balanced_accuracy": {
+            "value": 0.9,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.898989898989899,
+            "denominator": {
+              "F1_A": 27,
+              "F1_B": 33,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9955555555555555,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8,
+            "denominator": 15,
+            "numerator": 12
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.2,
+            "denominator": 15,
+            "numerator": 3
+          },
+          "buggy_prediction_rate": {
+            "value": 0.6,
+            "denominator": 30,
+            "numerator": 18
+          },
+          "confusion_matrix": {
+            "TN": 12,
+            "FP": 3,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.10103612067789057,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 1.1610981728222447,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P4": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9,
+            "denominator": 30,
+            "numerator": 27
+          },
+          "balanced_accuracy": {
+            "value": 0.9,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.898989898989899,
+            "denominator": {
+              "F1_A": 27,
+              "F1_B": 33,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 1.0,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8,
+            "denominator": 15,
+            "numerator": 12
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.2,
+            "denominator": 15,
+            "numerator": 3
+          },
+          "buggy_prediction_rate": {
+            "value": 0.6,
+            "denominator": 30,
+            "numerator": 18
+          },
+          "confusion_matrix": {
+            "TN": 12,
+            "FP": 3,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.10475081776409115,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 1.36940394629636,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        }
+      }
+    },
+    "M1": {
+      "pooled_accuracy": {
+        "value": 0.925,
+        "denominator": 120,
+        "numerator": 111
+      },
+      "fixed_raw_errors": 4,
+      "new_errors": 0,
+      "by_prompt": {
+        "P1": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": 30,
+            "numerator": 28
+          },
+          "balanced_accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.9330357142857143,
+            "denominator": {
+              "F1_A": 28,
+              "F1_B": 32,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9955555555555555,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": 15,
+            "numerator": 13
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.13333333333333333,
+            "denominator": 15,
+            "numerator": 2
+          },
+          "buggy_prediction_rate": {
+            "value": 0.5666666666666667,
+            "denominator": 30,
+            "numerator": 17
+          },
+          "confusion_matrix": {
+            "TN": 13,
+            "FP": 2,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.06663076526545558,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 0.5600491244005384,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P2": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": 30,
+            "numerator": 28
+          },
+          "balanced_accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.9330357142857143,
+            "denominator": {
+              "F1_A": 28,
+              "F1_B": 32,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9911111111111112,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": 15,
+            "numerator": 13
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.13333333333333333,
+            "denominator": 15,
+            "numerator": 2
+          },
+          "buggy_prediction_rate": {
+            "value": 0.5666666666666667,
+            "denominator": 30,
+            "numerator": 17
+          },
+          "confusion_matrix": {
+            "TN": 13,
+            "FP": 2,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.07017152787559737,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 0.5966495029476718,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P3": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": 30,
+            "numerator": 28
+          },
+          "balanced_accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.9330357142857143,
+            "denominator": {
+              "F1_A": 28,
+              "F1_B": 32,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9955555555555555,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": 15,
+            "numerator": 13
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.13333333333333333,
+            "denominator": 15,
+            "numerator": 2
+          },
+          "buggy_prediction_rate": {
+            "value": 0.5666666666666667,
+            "denominator": 30,
+            "numerator": 17
+          },
+          "confusion_matrix": {
+            "TN": 13,
+            "FP": 2,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.07083611971593662,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 0.5277713253007823,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P4": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9,
+            "denominator": 30,
+            "numerator": 27
+          },
+          "balanced_accuracy": {
+            "value": 0.9,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.898989898989899,
+            "denominator": {
+              "F1_A": 27,
+              "F1_B": 33,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 1.0,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8,
+            "denominator": 15,
+            "numerator": 12
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.2,
+            "denominator": 15,
+            "numerator": 3
+          },
+          "buggy_prediction_rate": {
+            "value": 0.6,
+            "denominator": 30,
+            "numerator": 18
+          },
+          "confusion_matrix": {
+            "TN": 12,
+            "FP": 3,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.09940407287949586,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 0.7042816036152023,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        }
+      }
+    },
+    "M2": {
+      "pooled_accuracy": {
+        "value": 0.9,
+        "denominator": 120,
+        "numerator": 108
+      },
+      "fixed_raw_errors": 1,
+      "new_errors": 0,
+      "by_prompt": {
+        "P1": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": 30,
+            "numerator": 28
+          },
+          "balanced_accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.9330357142857143,
+            "denominator": {
+              "F1_A": 28,
+              "F1_B": 32,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9955555555555555,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": 15,
+            "numerator": 13
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.13333333333333333,
+            "denominator": 15,
+            "numerator": 2
+          },
+          "buggy_prediction_rate": {
+            "value": 0.5666666666666667,
+            "denominator": 30,
+            "numerator": 17
+          },
+          "confusion_matrix": {
+            "TN": 13,
+            "FP": 2,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.07410619260002506,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 0.9784006682577512,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P2": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": 30,
+            "numerator": 26
+          },
+          "balanced_accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.8642533936651584,
+            "denominator": {
+              "F1_A": 26,
+              "F1_B": 34,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9911111111111112,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.7333333333333333,
+            "denominator": 15,
+            "numerator": 11
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.26666666666666666,
+            "denominator": 15,
+            "numerator": 4
+          },
+          "buggy_prediction_rate": {
+            "value": 0.6333333333333333,
+            "denominator": 30,
+            "numerator": 19
+          },
+          "confusion_matrix": {
+            "TN": 11,
+            "FP": 4,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.12629854898551668,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 1.1534580934862484,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P3": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9,
+            "denominator": 30,
+            "numerator": 27
+          },
+          "balanced_accuracy": {
+            "value": 0.9,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.898989898989899,
+            "denominator": {
+              "F1_A": 27,
+              "F1_B": 33,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9955555555555555,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8,
+            "denominator": 15,
+            "numerator": 12
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.2,
+            "denominator": 15,
+            "numerator": 3
+          },
+          "buggy_prediction_rate": {
+            "value": 0.6,
+            "denominator": 30,
+            "numerator": 18
+          },
+          "confusion_matrix": {
+            "TN": 12,
+            "FP": 3,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.1003228691090574,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 1.1148934516360864,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P4": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9,
+            "denominator": 30,
+            "numerator": 27
+          },
+          "balanced_accuracy": {
+            "value": 0.9,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.898989898989899,
+            "denominator": {
+              "F1_A": 27,
+              "F1_B": 33,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 1.0,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8,
+            "denominator": 15,
+            "numerator": 12
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.2,
+            "denominator": 15,
+            "numerator": 3
+          },
+          "buggy_prediction_rate": {
+            "value": 0.6,
+            "denominator": 30,
+            "numerator": 18
+          },
+          "confusion_matrix": {
+            "TN": 12,
+            "FP": 3,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.1022906866566207,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 1.3145252374312895,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        }
+      }
+    },
+    "M3": {
+      "pooled_accuracy": {
+        "value": 0.95,
+        "denominator": 120,
+        "numerator": 114
+      },
+      "fixed_raw_errors": 7,
+      "new_errors": 0,
+      "by_prompt": {
+        "P1": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9666666666666667,
+            "denominator": 30,
+            "numerator": 29
+          },
+          "balanced_accuracy": {
+            "value": 0.9666666666666667,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.9666295884315907,
+            "denominator": {
+              "F1_A": 29,
+              "F1_B": 31,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9955555555555555,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": 15,
+            "numerator": 14
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.06666666666666667,
+            "denominator": 15,
+            "numerator": 1
+          },
+          "buggy_prediction_rate": {
+            "value": 0.5333333333333333,
+            "denominator": 30,
+            "numerator": 16
+          },
+          "confusion_matrix": {
+            "TN": 14,
+            "FP": 1,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.02833625140133281,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 0.10065939448657225,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P2": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": 30,
+            "numerator": 28
+          },
+          "balanced_accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.9330357142857143,
+            "denominator": {
+              "F1_A": 28,
+              "F1_B": 32,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9911111111111112,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": 15,
+            "numerator": 13
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.13333333333333333,
+            "denominator": 15,
+            "numerator": 2
+          },
+          "buggy_prediction_rate": {
+            "value": 0.5666666666666667,
+            "denominator": 30,
+            "numerator": 17
+          },
+          "confusion_matrix": {
+            "TN": 13,
+            "FP": 2,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.03806564284768164,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 0.11938206717509998,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P3": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9666666666666667,
+            "denominator": 30,
+            "numerator": 29
+          },
+          "balanced_accuracy": {
+            "value": 0.9666666666666667,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.9666295884315907,
+            "denominator": {
+              "F1_A": 29,
+              "F1_B": 31,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 0.9955555555555555,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": 15,
+            "numerator": 14
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.06666666666666667,
+            "denominator": 15,
+            "numerator": 1
+          },
+          "buggy_prediction_rate": {
+            "value": 0.5333333333333333,
+            "denominator": 30,
+            "numerator": 16
+          },
+          "confusion_matrix": {
+            "TN": 14,
+            "FP": 1,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.03420676884900928,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 0.11759012053863233,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        },
+        "P4": {
+          "scheduled": 30,
+          "attempted": 30,
+          "eligible_raw": 30,
+          "eligible_by_label": {
+            "A": 15,
+            "B": 15
+          },
+          "accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": 30,
+            "numerator": 28
+          },
+          "balanced_accuracy": {
+            "value": 0.9333333333333333,
+            "denominator": {
+              "A": 15,
+              "B": 15
+            }
+          },
+          "macro_f1": {
+            "value": 0.9330357142857143,
+            "denominator": {
+              "F1_A": 28,
+              "F1_B": 32,
+              "queries": 30
+            }
+          },
+          "auroc": {
+            "value": 1.0,
+            "denominator": 225,
+            "queries": 30,
+            "A": 15,
+            "B": 15
+          },
+          "pair_accuracy": {
+            "value": 0.8666666666666667,
+            "denominator": 15,
+            "numerator": 13
+          },
+          "false_acceptance_rate": {
+            "value": 0.0,
+            "denominator": 15,
+            "numerator": 0
+          },
+          "false_rejection_rate": {
+            "value": 0.13333333333333333,
+            "denominator": 15,
+            "numerator": 2
+          },
+          "buggy_prediction_rate": {
+            "value": 0.5666666666666667,
+            "denominator": 30,
+            "numerator": 17
+          },
+          "confusion_matrix": {
+            "TN": 13,
+            "FP": 2,
+            "FN": 0,
+            "TP": 15,
+            "denominator": 30,
+            "row_A": 15,
+            "row_B": 15
+          },
+          "brier_score": {
+            "value": 0.02976813992264027,
+            "denominator": 30
+          },
+          "nll": {
+            "value": 0.10550225975352796,
+            "denominator": 30
+          },
+          "candidate_coverage": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "candidate_coverage_among_attempted": {
+            "value": 1.0,
+            "denominator": 30,
+            "numerator": 30
+          },
+          "coverage_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "coverage_among_attempted_by_true_label": {
+            "A": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            },
+            "B": {
+              "value": 1.0,
+              "denominator": 15,
+              "numerator": 15
+            }
+          },
+          "generated_argmax_agreement": {
+            "value": null,
+            "denominator": 0,
+            "numerator": 0
+          }
+        }
+      }
+    }
+  },
+  "usage": {
+    "original_001_056": {
+      "input_tokens": {
+        "tokens": 114779,
+        "requests_reporting": 56
+      },
+      "cached_tokens": {
+        "tokens": 0,
+        "requests_reporting": 56
+      },
+      "cache_write_tokens": {
+        "tokens": 114611,
+        "requests_reporting": 56
+      },
+      "output_tokens": {
+        "tokens": 280,
+        "requests_reporting": 56
+      },
+      "reasoning_tokens": {
+        "tokens": 0,
+        "requests_reporting": 56
+      },
+      "total_tokens": {
+        "tokens": 115059,
+        "requests_reporting": 56
+      },
+      "attempts": 56,
+      "estimated_cost_usd": "0.14483175",
+      "conservative_accrual_usd": "0.15242125",
+      "attempts_without_measured_cost": 0
+    },
+    "continuation_057_140": {
+      "input_tokens": {
+        "tokens": 173495,
+        "requests_reporting": 84
+      },
+      "cached_tokens": {
+        "tokens": 0,
+        "requests_reporting": 84
+      },
+      "cache_write_tokens": {
+        "tokens": 173243,
+        "requests_reporting": 84
+      },
+      "output_tokens": {
+        "tokens": 420,
+        "requests_reporting": 84
+      },
+      "reasoning_tokens": {
+        "tokens": 0,
+        "requests_reporting": 84
+      },
+      "total_tokens": {
+        "tokens": 173915,
+        "requests_reporting": 84
+      },
+      "attempts": 84,
+      "estimated_cost_usd": "0.21890575",
+      "conservative_accrual_usd": "0.23030875",
+      "attempts_without_measured_cost": 0
+    },
+    "content_free": {
+      "input_tokens": {
+        "tokens": 20058,
+        "requests_reporting": 12
+      },
+      "cached_tokens": {
+        "tokens": 0,
+        "requests_reporting": 12
+      },
+      "cache_write_tokens": {
+        "tokens": 20022,
+        "requests_reporting": 12
+      },
+      "output_tokens": {
+        "tokens": 60,
+        "requests_reporting": 12
+      },
+      "reasoning_tokens": {
+        "tokens": 0,
+        "requests_reporting": 12
+      },
+      "total_tokens": {
+        "tokens": 20118,
+        "requests_reporting": 12
+      },
+      "attempts": 12,
+      "estimated_cost_usd": "0.02536350",
+      "conservative_accrual_usd": "0.02698000",
+      "attempts_without_measured_cost": 0
+    },
+    "rtl": {
+      "input_tokens": {
+        "tokens": 268216,
+        "requests_reporting": 128
+      },
+      "cached_tokens": {
+        "tokens": 0,
+        "requests_reporting": 128
+      },
+      "cache_write_tokens": {
+        "tokens": 267832,
+        "requests_reporting": 128
+      },
+      "output_tokens": {
+        "tokens": 640,
+        "requests_reporting": 128
+      },
+      "reasoning_tokens": {
+        "tokens": 0,
+        "requests_reporting": 128
+      },
+      "total_tokens": {
+        "tokens": 268856,
+        "requests_reporting": 128
+      },
+      "attempts": 128,
+      "estimated_cost_usd": "0.33837400",
+      "conservative_accrual_usd": "0.35575000",
+      "attempts_without_measured_cost": 0
+    },
+    "cumulative": {
+      "input_tokens": {
+        "tokens": 288274,
+        "requests_reporting": 140
+      },
+      "cached_tokens": {
+        "tokens": 0,
+        "requests_reporting": 140
+      },
+      "cache_write_tokens": {
+        "tokens": 287854,
+        "requests_reporting": 140
+      },
+      "output_tokens": {
+        "tokens": 700,
+        "requests_reporting": 140
+      },
+      "reasoning_tokens": {
+        "tokens": 0,
+        "requests_reporting": 140
+      },
+      "total_tokens": {
+        "tokens": 288974,
+        "requests_reporting": 140
+      },
+      "attempts": 140,
+      "estimated_cost_usd": "0.36373750",
+      "conservative_accrual_usd": "0.38273000",
+      "attempts_without_measured_cost": 0
+    }
+  }
+}

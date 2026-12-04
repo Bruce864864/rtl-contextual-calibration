@@ -1,0 +1,61 @@
+{
+  "status": "offline_only_not_authorized",
+  "sent_attempts": 0,
+  "request_count": 504,
+  "design_pairs": 63,
+  "rtl_instances": 126,
+  "design_families": 28,
+  "request_plan_sha256": "3617a8e9e8b793436181d8c01e04c281514b159a8f5be8418dc191285a04bf3d",
+  "supervised_parameters_sha256": "985b711993220d0dbbf57b19b2456a37c4651ffa8e32c338e2bbb46b0f1eaf86",
+  "analysis_code_sha256": "254598cd86c7a0e7276e6975d2983d128648cd8c0795af8423b9b2d10425a831",
+  "reference_provenance_sha256": "d46c5aa22bcfae85e35c8a0732f7fba7818975d9f4da4d1f704afe8a63795d26",
+  "methods": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5"
+  ],
+  "prior_m3": 0.5,
+  "predeclared_prior_sensitivity": [
+    0.25,
+    0.4,
+    0.5,
+    0.6,
+    0.75
+  ],
+  "bootstrap": {
+    "unit": "design family",
+    "replicates": 10000,
+    "seed": 211,
+    "recompute_batch_m2_m3": true,
+    "keep_m4_m5_fixed": true
+  },
+  "primary_endpoints": [
+    "equally weighted across prompts M1-M0 balanced accuracy",
+    "equally weighted across prompts M1-M0 NLL",
+    "M0 minus M1 mean pairwise prompt disagreement"
+  ],
+  "selective_coverage": [
+    1.0,
+    0.9,
+    0.8,
+    0.7,
+    0.5
+  ],
+  "false_acceptance_to_false_rejection_ratios": [
+    1,
+    5,
+    10
+  ],
+  "refer_costs": [
+    0.1,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "analysis_cohort": "Both siblings have exact A and B in P1 through P4; preserve sibling/prompt/method pairing",
+  "batch_m2_m3": "Only unlabeled scores in the protocol-eligible Final Test target batch, never Calibration-trained shifts",
+  "m4_m5": "Use the frozen Calibration-trained a and b; no Final Test label fitting or method changes"
+}

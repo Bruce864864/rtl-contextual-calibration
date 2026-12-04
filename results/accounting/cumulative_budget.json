@@ -1,0 +1,14 @@
+{
+  "currency": "USD",
+  "basis": "local estimate from reported API usage; subject to service billing",
+  "pilot_attempts": 140,
+  "calibration_attempts": 192,
+  "final_test_attempts": 504,
+  "cumulative_attempts": 836,
+  "pilot_estimated_cost_usd": "0.36373750",
+  "calibration_estimated_cost_usd": "0.50987600",
+  "final_test_estimated_cost_usd": "1.35335650",
+  "cumulative_estimated_cost_usd": "2.22697000",
+  "cumulative_conservative_accrual_usd": "2.34332",
+  "final_test_additional_local_cap_usd": "2.00"
+}

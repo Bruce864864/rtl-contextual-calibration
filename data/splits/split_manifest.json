@@ -1,0 +1,1264 @@
+{
+  "seed": 211,
+  "source_commit": "981829ed46061adc2a2591f86f5eae5227518cbe",
+  "exclusions": {
+    "P032": "The siblings have different named interfaces. The spec lists q as input; the testbench wires q as output and never connects the buggy dout.",
+    "P068": "Both siblings reach the upstream testbench watchdog despite interpretable mismatch counts.",
+    "P076": "C151 passes the upstream testbench but contradicts the published K-map at ab=10, cd=11 (required 1, actual mux_in[2]=~d=0). See paper Appendix D."
+  },
+  "length_tertiles_pair_mean_o200k_base": [
+    97.333333326,
+    211.166666674
+  ],
+  "solver": {
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  "splits": {
+    "demonstration": {
+      "pair_count": 8,
+      "family_count": 8,
+      "pairs": [
+        {
+          "pair_id": "P009",
+          "family": "P009",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C017",
+            "C018"
+          ]
+        },
+        {
+          "pair_id": "P023",
+          "family": "P023",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_tuned",
+          "cases": [
+            "C046",
+            "C045"
+          ]
+        },
+        {
+          "pair_id": "P030",
+          "family": "P030",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C059",
+            "C060"
+          ]
+        },
+        {
+          "pair_id": "P052",
+          "family": "P052",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C103",
+            "C104"
+          ]
+        },
+        {
+          "pair_id": "P061",
+          "family": "P061",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C122",
+            "C121"
+          ]
+        },
+        {
+          "pair_id": "P063",
+          "family": "P063",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C126",
+            "C125"
+          ]
+        },
+        {
+          "pair_id": "P103",
+          "family": "P103",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C206",
+            "C205"
+          ]
+        },
+        {
+          "pair_id": "P104",
+          "family": "P104",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C207",
+            "C208"
+          ]
+        }
+      ]
+    },
+    "pilot": {
+      "pair_count": 16,
+      "family_count": 11,
+      "pairs": [
+        {
+          "pair_id": "P010",
+          "family": "P010",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C019",
+            "C020"
+          ]
+        },
+        {
+          "pair_id": "P015",
+          "family": "P015",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "assignment",
+          "cases": [
+            "C030",
+            "C029"
+          ]
+        },
+        {
+          "pair_id": "P019",
+          "family": "P019",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C038",
+            "C037"
+          ]
+        },
+        {
+          "pair_id": "P029",
+          "family": "P019",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C058",
+            "C057"
+          ]
+        },
+        {
+          "pair_id": "P041",
+          "family": "P041",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C082",
+            "C081"
+          ]
+        },
+        {
+          "pair_id": "P048",
+          "family": "P041",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C096",
+            "C095"
+          ]
+        },
+        {
+          "pair_id": "P056",
+          "family": "P041",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C111",
+            "C112"
+          ]
+        },
+        {
+          "pair_id": "P060",
+          "family": "P060",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C119",
+            "C120"
+          ]
+        },
+        {
+          "pair_id": "P064",
+          "family": "P064",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_tuned",
+          "cases": [
+            "C127",
+            "C128"
+          ]
+        },
+        {
+          "pair_id": "P065",
+          "family": "P041",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C130",
+            "C129"
+          ]
+        },
+        {
+          "pair_id": "P073",
+          "family": "P073",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C146",
+            "C145"
+          ]
+        },
+        {
+          "pair_id": "P075",
+          "family": "P075",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C150",
+            "C149"
+          ]
+        },
+        {
+          "pair_id": "P088",
+          "family": "P088",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C176",
+            "C175"
+          ]
+        },
+        {
+          "pair_id": "P092",
+          "family": "P092",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C183",
+            "C184"
+          ]
+        },
+        {
+          "pair_id": "P100",
+          "family": "P088",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C200",
+            "C199"
+          ]
+        },
+        {
+          "pair_id": "P109",
+          "family": "P109",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C218",
+            "C217"
+          ]
+        }
+      ]
+    },
+    "calibration": {
+      "pair_count": 24,
+      "family_count": 17,
+      "pairs": [
+        {
+          "pair_id": "P007",
+          "family": "P007",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C013",
+            "C014"
+          ]
+        },
+        {
+          "pair_id": "P008",
+          "family": "P008",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C016",
+            "C015"
+          ]
+        },
+        {
+          "pair_id": "P011",
+          "family": "P011",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C022",
+            "C021"
+          ]
+        },
+        {
+          "pair_id": "P017",
+          "family": "P007",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "assignment",
+          "cases": [
+            "C033",
+            "C034"
+          ]
+        },
+        {
+          "pair_id": "P035",
+          "family": "P035",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C070",
+            "C069"
+          ]
+        },
+        {
+          "pair_id": "P039",
+          "family": "P039",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C078",
+            "C077"
+          ]
+        },
+        {
+          "pair_id": "P042",
+          "family": "P039",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C083",
+            "C084"
+          ]
+        },
+        {
+          "pair_id": "P043",
+          "family": "P039",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C085",
+            "C086"
+          ]
+        },
+        {
+          "pair_id": "P051",
+          "family": "P051",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C102",
+            "C101"
+          ]
+        },
+        {
+          "pair_id": "P053",
+          "family": "P053",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C106",
+            "C105"
+          ]
+        },
+        {
+          "pair_id": "P054",
+          "family": "P054",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C107",
+            "C108"
+          ]
+        },
+        {
+          "pair_id": "P059",
+          "family": "P059",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C117",
+            "C118"
+          ]
+        },
+        {
+          "pair_id": "P062",
+          "family": "P039",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C123",
+            "C124"
+          ]
+        },
+        {
+          "pair_id": "P066",
+          "family": "P066",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C131",
+            "C132"
+          ]
+        },
+        {
+          "pair_id": "P067",
+          "family": "P067",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C134",
+            "C133"
+          ]
+        },
+        {
+          "pair_id": "P070",
+          "family": "P070",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C139",
+            "C140"
+          ]
+        },
+        {
+          "pair_id": "P077",
+          "family": "P077",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C154",
+            "C153"
+          ]
+        },
+        {
+          "pair_id": "P078",
+          "family": "P078",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C156",
+            "C155"
+          ]
+        },
+        {
+          "pair_id": "P080",
+          "family": "P066",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C159",
+            "C160"
+          ]
+        },
+        {
+          "pair_id": "P085",
+          "family": "P085",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C169",
+            "C170"
+          ]
+        },
+        {
+          "pair_id": "P086",
+          "family": "P086",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_tuned",
+          "cases": [
+            "C172",
+            "C171"
+          ]
+        },
+        {
+          "pair_id": "P111",
+          "family": "P066",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C221",
+            "C222"
+          ]
+        },
+        {
+          "pair_id": "P115",
+          "family": "P115",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C230",
+            "C229"
+          ]
+        },
+        {
+          "pair_id": "P116",
+          "family": "P066",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C232",
+            "C231"
+          ]
+        }
+      ]
+    },
+    "final_test": {
+      "pair_count": 63,
+      "family_count": 28,
+      "pairs": [
+        {
+          "pair_id": "P001",
+          "family": "P001",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C001",
+            "C002"
+          ]
+        },
+        {
+          "pair_id": "P002",
+          "family": "P001",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C004",
+            "C003"
+          ]
+        },
+        {
+          "pair_id": "P003",
+          "family": "P003",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C005",
+            "C006"
+          ]
+        },
+        {
+          "pair_id": "P004",
+          "family": "P003",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C007",
+            "C008"
+          ]
+        },
+        {
+          "pair_id": "P005",
+          "family": "P003",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C009",
+            "C010"
+          ]
+        },
+        {
+          "pair_id": "P006",
+          "family": "P006",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "arithmetic",
+          "cases": [
+            "C012",
+            "C011"
+          ]
+        },
+        {
+          "pair_id": "P012",
+          "family": "P001",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "assignment",
+          "cases": [
+            "C023",
+            "C024"
+          ]
+        },
+        {
+          "pair_id": "P013",
+          "family": "P001",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "assignment",
+          "cases": [
+            "C025",
+            "C026"
+          ]
+        },
+        {
+          "pair_id": "P014",
+          "family": "P001",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "assignment",
+          "cases": [
+            "C027",
+            "C028"
+          ]
+        },
+        {
+          "pair_id": "P016",
+          "family": "P016",
+          "type": "sequential",
+          "source": "ChipBench",
+          "category": "assignment",
+          "cases": [
+            "C032",
+            "C031"
+          ]
+        },
+        {
+          "pair_id": "P021",
+          "family": "P021",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C042",
+            "C041"
+          ]
+        },
+        {
+          "pair_id": "P024",
+          "family": "P024",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_tuned",
+          "cases": [
+            "C048",
+            "C047"
+          ]
+        },
+        {
+          "pair_id": "P025",
+          "family": "P025",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_tuned",
+          "cases": [
+            "C049",
+            "C050"
+          ]
+        },
+        {
+          "pair_id": "P026",
+          "family": "P026",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C051",
+            "C052"
+          ]
+        },
+        {
+          "pair_id": "P027",
+          "family": "P027",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C054",
+            "C053"
+          ]
+        },
+        {
+          "pair_id": "P031",
+          "family": "P031",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C062",
+            "C061"
+          ]
+        },
+        {
+          "pair_id": "P033",
+          "family": "P033",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C066",
+            "C065"
+          ]
+        },
+        {
+          "pair_id": "P034",
+          "family": "P034",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C068",
+            "C067"
+          ]
+        },
+        {
+          "pair_id": "P036",
+          "family": "P034",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C071",
+            "C072"
+          ]
+        },
+        {
+          "pair_id": "P037",
+          "family": "P034",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C073",
+            "C074"
+          ]
+        },
+        {
+          "pair_id": "P038",
+          "family": "P034",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C076",
+            "C075"
+          ]
+        },
+        {
+          "pair_id": "P040",
+          "family": "P040",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C080",
+            "C079"
+          ]
+        },
+        {
+          "pair_id": "P044",
+          "family": "P044",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C088",
+            "C087"
+          ]
+        },
+        {
+          "pair_id": "P045",
+          "family": "P045",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_tuned",
+          "cases": [
+            "C090",
+            "C089"
+          ]
+        },
+        {
+          "pair_id": "P046",
+          "family": "P046",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C091",
+            "C092"
+          ]
+        },
+        {
+          "pair_id": "P049",
+          "family": "P049",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C098",
+            "C097"
+          ]
+        },
+        {
+          "pair_id": "P050",
+          "family": "P046",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C100",
+            "C099"
+          ]
+        },
+        {
+          "pair_id": "P055",
+          "family": "P055",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C110",
+            "C109"
+          ]
+        },
+        {
+          "pair_id": "P057",
+          "family": "P034",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C114",
+            "C113"
+          ]
+        },
+        {
+          "pair_id": "P058",
+          "family": "P034",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C116",
+            "C115"
+          ]
+        },
+        {
+          "pair_id": "P069",
+          "family": "P069",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C137",
+            "C138"
+          ]
+        },
+        {
+          "pair_id": "P071",
+          "family": "P071",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C142",
+            "C141"
+          ]
+        },
+        {
+          "pair_id": "P072",
+          "family": "P068",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C143",
+            "C144"
+          ]
+        },
+        {
+          "pair_id": "P074",
+          "family": "P069",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C148",
+            "C147"
+          ]
+        },
+        {
+          "pair_id": "P079",
+          "family": "P069",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C158",
+            "C157"
+          ]
+        },
+        {
+          "pair_id": "P081",
+          "family": "P069",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C162",
+            "C161"
+          ]
+        },
+        {
+          "pair_id": "P082",
+          "family": "P069",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C164",
+            "C163"
+          ]
+        },
+        {
+          "pair_id": "P083",
+          "family": "P069",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C166",
+            "C165"
+          ]
+        },
+        {
+          "pair_id": "P087",
+          "family": "P087",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C173",
+            "C174"
+          ]
+        },
+        {
+          "pair_id": "P089",
+          "family": "P087",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C178",
+            "C177"
+          ]
+        },
+        {
+          "pair_id": "P090",
+          "family": "P087",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_tuned",
+          "cases": [
+            "C180",
+            "C179"
+          ]
+        },
+        {
+          "pair_id": "P091",
+          "family": "P087",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C181",
+            "C182"
+          ]
+        },
+        {
+          "pair_id": "P093",
+          "family": "P046",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C186",
+            "C185"
+          ]
+        },
+        {
+          "pair_id": "P094",
+          "family": "P046",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C187",
+            "C188"
+          ]
+        },
+        {
+          "pair_id": "P095",
+          "family": "P069",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C190",
+            "C189"
+          ]
+        },
+        {
+          "pair_id": "P096",
+          "family": "P087",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C192",
+            "C191"
+          ]
+        },
+        {
+          "pair_id": "P097",
+          "family": "P087",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C194",
+            "C193"
+          ]
+        },
+        {
+          "pair_id": "P098",
+          "family": "P098",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C195",
+            "C196"
+          ]
+        },
+        {
+          "pair_id": "P099",
+          "family": "P046",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C198",
+            "C197"
+          ]
+        },
+        {
+          "pair_id": "P101",
+          "family": "P046",
+          "type": "combinational",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C201",
+            "C202"
+          ]
+        },
+        {
+          "pair_id": "P102",
+          "family": "P102",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C204",
+            "C203"
+          ]
+        },
+        {
+          "pair_id": "P105",
+          "family": "P105",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C210",
+            "C209"
+          ]
+        },
+        {
+          "pair_id": "P106",
+          "family": "P106",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C211",
+            "C212"
+          ]
+        },
+        {
+          "pair_id": "P107",
+          "family": "P105",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C214",
+            "C213"
+          ]
+        },
+        {
+          "pair_id": "P108",
+          "family": "P108",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C216",
+            "C215"
+          ]
+        },
+        {
+          "pair_id": "P110",
+          "family": "P102",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C220",
+            "C219"
+          ]
+        },
+        {
+          "pair_id": "P112",
+          "family": "P069",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C224",
+            "C223"
+          ]
+        },
+        {
+          "pair_id": "P113",
+          "family": "P106",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C226",
+            "C225"
+          ]
+        },
+        {
+          "pair_id": "P114",
+          "family": "P069",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C227",
+            "C228"
+          ]
+        },
+        {
+          "pair_id": "P117",
+          "family": "P102",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C233",
+            "C234"
+          ]
+        },
+        {
+          "pair_id": "P118",
+          "family": "P118",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C236",
+            "C235"
+          ]
+        },
+        {
+          "pair_id": "P119",
+          "family": "P106",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C238",
+            "C237"
+          ]
+        },
+        {
+          "pair_id": "P120",
+          "family": "P102",
+          "type": "sequential",
+          "source": "RTLRepairBench",
+          "category": "realbug_base",
+          "cases": [
+            "C240",
+            "C239"
+          ]
+        }
+      ]
+    }
+  }
+}

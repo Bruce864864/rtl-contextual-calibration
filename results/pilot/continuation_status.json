@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "started_at_utc": "2026-11-26T03:35:18.574+00:00",
+  "initial_attempts": 56,
+  "authorized_first": 57,
+  "authorized_last": 140,
+  "planned_requests": 140,
+  "max_retries": 0,
+  "stop_policy": "rtl-calibration-pilot-stop-policy-v2",
+  "verified_requests": 140,
+  "verified_continuation_requests": 84,
+  "stop_reason": null,
+  "pre_continuation_accrual_usd": "0.15242125",
+  "pre_continuation_estimate_usd": "0.14483175",
+  "attempts": 140,
+  "continuation_attempts": 84,
+  "finished_at_utc": "2026-11-26T03:36:47.474+00:00"
+}

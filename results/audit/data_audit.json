@@ -1,0 +1,547 @@
+{
+  "raw_pairs": 114,
+  "raw_cases": 228,
+  "sources": {
+    "ChipBench": 17,
+    "RTLRepairBench": 97
+  },
+  "design_type": {
+    "sequential": 80,
+    "combinational": 34
+  },
+  "categories": {
+    "arithmetic": 11,
+    "assignment": 6,
+    "realbug_base": 90,
+    "realbug_tuned": 7
+  },
+  "roles": {
+    "A": 114,
+    "B": 114
+  },
+  "lengths": {
+    "rtl_lines": {
+      "n": 228,
+      "min": 6,
+      "p25": 14.75,
+      "median": 22.0,
+      "mean": 28.724,
+      "p75": 37.0,
+      "p90": 53.60000000000002,
+      "max": 134
+    },
+    "rtl_chars": {
+      "n": 228,
+      "min": 84,
+      "p25": 194.75,
+      "median": 406.0,
+      "mean": 602.912,
+      "p75": 793.5,
+      "p90": 1273.2000000000005,
+      "max": 4143
+    },
+    "rtl_tokens": {
+      "n": 228,
+      "min": 26,
+      "p25": 70.0,
+      "median": 129.5,
+      "mean": 185.768,
+      "p75": 255.0,
+      "p90": 371.3,
+      "max": 930
+    },
+    "spec_chars": {
+      "n": 114,
+      "min": 233,
+      "p25": 466.0,
+      "median": 740.0,
+      "mean": 906.167,
+      "p75": 1146.0,
+      "p90": 1654.3,
+      "max": 2962
+    },
+    "spec_words": {
+      "n": 114,
+      "min": 41,
+      "p25": 86.25,
+      "median": 132.0,
+      "mean": 159.518,
+      "p75": 203.5,
+      "p90": 290.1,
+      "max": 496
+    },
+    "spec_tokens": {
+      "n": 114,
+      "min": 53,
+      "p25": 131.25,
+      "median": 205.5,
+      "mean": 254.219,
+      "p75": 337.75,
+      "p90": 472.0,
+      "max": 1056
+    }
+  },
+  "raw_spec_exact_cross_pair": [],
+  "spec_body_exact_cross_pair": [],
+  "raw_rtl_exact": [],
+  "normalized_rtl_exact": [],
+  "repeated_source_tasks": [],
+  "order_only_port_changes": [
+    "P039",
+    "P042",
+    "P043",
+    "P045",
+    "P057",
+    "P087",
+    "P089",
+    "P090",
+    "P091",
+    "P096",
+    "P097",
+    "P106",
+    "P119"
+  ],
+  "comment_count": 293,
+  "comment_cases": 65,
+  "hint_comment_cases": [],
+  "spec_keyword_cases": [
+    {
+      "case": "C001",
+      "term": "should be"
+    },
+    {
+      "case": "C004",
+      "term": "should be"
+    },
+    {
+      "case": "C005",
+      "term": "should be"
+    },
+    {
+      "case": "C007",
+      "term": "should be"
+    },
+    {
+      "case": "C009",
+      "term": "should be"
+    },
+    {
+      "case": "C017",
+      "term": "fixed"
+    },
+    {
+      "case": "C019",
+      "term": "should be"
+    },
+    {
+      "case": "C023",
+      "term": "should be"
+    },
+    {
+      "case": "C025",
+      "term": "should be"
+    },
+    {
+      "case": "C027",
+      "term": "should be"
+    },
+    {
+      "case": "C030",
+      "term": "should be"
+    },
+    {
+      "case": "C078",
+      "term": "should be"
+    },
+    {
+      "case": "C080",
+      "term": "should be"
+    },
+    {
+      "case": "C082",
+      "term": "should be"
+    },
+    {
+      "case": "C083",
+      "term": "should be"
+    },
+    {
+      "case": "C085",
+      "term": "should be"
+    },
+    {
+      "case": "C096",
+      "term": "should be"
+    },
+    {
+      "case": "C110",
+      "term": "should be"
+    },
+    {
+      "case": "C116",
+      "term": "should be"
+    },
+    {
+      "case": "C123",
+      "term": "should be"
+    },
+    {
+      "case": "C135",
+      "term": "should be"
+    },
+    {
+      "case": "C139",
+      "term": "should be"
+    },
+    {
+      "case": "C150",
+      "term": "should be"
+    },
+    {
+      "case": "C176",
+      "term": "should be"
+    },
+    {
+      "case": "C200",
+      "term": "should be"
+    },
+    {
+      "case": "C216",
+      "term": "should be"
+    },
+    {
+      "case": "C218",
+      "term": "error"
+    }
+  ],
+  "families": {
+    "P001": [
+      "P001",
+      "P002",
+      "P012",
+      "P013",
+      "P014"
+    ],
+    "P003": [
+      "P003",
+      "P004",
+      "P005"
+    ],
+    "P006": [
+      "P006"
+    ],
+    "P007": [
+      "P007",
+      "P017"
+    ],
+    "P008": [
+      "P008"
+    ],
+    "P009": [
+      "P009"
+    ],
+    "P010": [
+      "P010"
+    ],
+    "P011": [
+      "P011"
+    ],
+    "P015": [
+      "P015"
+    ],
+    "P016": [
+      "P016"
+    ],
+    "P019": [
+      "P019",
+      "P029"
+    ],
+    "P021": [
+      "P021"
+    ],
+    "P023": [
+      "P023"
+    ],
+    "P024": [
+      "P024"
+    ],
+    "P025": [
+      "P025"
+    ],
+    "P026": [
+      "P026"
+    ],
+    "P027": [
+      "P027"
+    ],
+    "P030": [
+      "P030"
+    ],
+    "P031": [
+      "P031"
+    ],
+    "P032": [
+      "P032"
+    ],
+    "P033": [
+      "P033"
+    ],
+    "P034": [
+      "P034",
+      "P036",
+      "P037",
+      "P038",
+      "P057",
+      "P058"
+    ],
+    "P035": [
+      "P035"
+    ],
+    "P039": [
+      "P039",
+      "P042",
+      "P043",
+      "P062"
+    ],
+    "P040": [
+      "P040"
+    ],
+    "P041": [
+      "P041",
+      "P048",
+      "P056",
+      "P065"
+    ],
+    "P044": [
+      "P044"
+    ],
+    "P045": [
+      "P045"
+    ],
+    "P046": [
+      "P046",
+      "P050",
+      "P093",
+      "P094",
+      "P099",
+      "P101"
+    ],
+    "P049": [
+      "P049"
+    ],
+    "P051": [
+      "P051"
+    ],
+    "P052": [
+      "P052"
+    ],
+    "P053": [
+      "P053"
+    ],
+    "P054": [
+      "P054"
+    ],
+    "P055": [
+      "P055"
+    ],
+    "P059": [
+      "P059"
+    ],
+    "P060": [
+      "P060"
+    ],
+    "P061": [
+      "P061"
+    ],
+    "P063": [
+      "P063"
+    ],
+    "P064": [
+      "P064"
+    ],
+    "P066": [
+      "P066",
+      "P080",
+      "P111",
+      "P116"
+    ],
+    "P067": [
+      "P067"
+    ],
+    "P068": [
+      "P068",
+      "P072"
+    ],
+    "P069": [
+      "P069",
+      "P074",
+      "P079",
+      "P081",
+      "P082",
+      "P083",
+      "P095",
+      "P112",
+      "P114"
+    ],
+    "P070": [
+      "P070"
+    ],
+    "P071": [
+      "P071"
+    ],
+    "P073": [
+      "P073"
+    ],
+    "P075": [
+      "P075"
+    ],
+    "P076": [
+      "P076"
+    ],
+    "P077": [
+      "P077"
+    ],
+    "P078": [
+      "P078"
+    ],
+    "P085": [
+      "P085"
+    ],
+    "P086": [
+      "P086"
+    ],
+    "P087": [
+      "P087",
+      "P089",
+      "P090",
+      "P091",
+      "P096",
+      "P097"
+    ],
+    "P088": [
+      "P088",
+      "P100"
+    ],
+    "P092": [
+      "P092"
+    ],
+    "P098": [
+      "P098"
+    ],
+    "P102": [
+      "P102",
+      "P110",
+      "P117",
+      "P120"
+    ],
+    "P103": [
+      "P103"
+    ],
+    "P104": [
+      "P104"
+    ],
+    "P105": [
+      "P105",
+      "P107"
+    ],
+    "P106": [
+      "P106",
+      "P113",
+      "P119"
+    ],
+    "P108": [
+      "P108"
+    ],
+    "P109": [
+      "P109"
+    ],
+    "P115": [
+      "P115"
+    ],
+    "P118": [
+      "P118"
+    ]
+  },
+  "eligible_family_count": 64,
+  "candidate_near_duplicate_edges": 96,
+  "tracks": {
+    "clean": 228,
+    "full": 240,
+    "hard": 44,
+    "syn": 100,
+    "artifact_pairs": [
+      "P018",
+      "P020",
+      "P022",
+      "P028",
+      "P047",
+      "P084"
+    ],
+    "artifact": 12,
+    "syn_matches_clean_task": [
+      "Prob013_m2014_q4e",
+      "Prob019_m2014_q4f",
+      "Prob035_count1to10",
+      "Prob036_ringer",
+      "Prob037_review2015_count1k",
+      "Prob040_count10",
+      "Prob046_dff8p",
+      "Prob054_edgedetect",
+      "Prob056_ece241_2013_q7",
+      "Prob063_review2015_shiftcount",
+      "Prob066_edgecapture",
+      "Prob067_countslow",
+      "Prob068_countbcd",
+      "Prob069_truthtable1",
+      "Prob072_thermostat",
+      "Prob073_dff16e",
+      "Prob079_fsm3onehot",
+      "Prob088_ece241_2014_q5b",
+      "Prob093_ece241_2014_q3",
+      "Prob095_review2015_fsmshift",
+      "Prob096_review2015_fsmseq",
+      "Prob100_fsm3comb",
+      "Prob105_rotate100",
+      "Prob107_fsm1s",
+      "Prob109_fsm1",
+      "Prob110_fsm2",
+      "Prob111_fsm2s",
+      "Prob112_always_case2",
+      "Prob117_circuit9",
+      "Prob121_2014_q3bfsm",
+      "Prob127_lemmings1",
+      "Prob129_ece241_2013_q8",
+      "Prob133_2014_q3fsm",
+      "Prob136_m2014_q6",
+      "Prob138_2012_q2fsm",
+      "Prob139_2013_q2bfsm",
+      "Prob142_lemmings2",
+      "Prob143_fsm_onehot",
+      "Prob148_2013_q2afsm",
+      "Prob152_lemmings3",
+      "Prob154_fsm_ps2data",
+      "Prob155_lemmings4"
+    ],
+    "syn_matches_artifact_task": [
+      "Prob010_mt2015_q4a",
+      "Prob104_mt2015_muxdff"
+    ],
+    "syn_only": [
+      "Prob030_popcount255",
+      "Prob075_counter_2bc",
+      "Prob081_7458",
+      "Prob089_ece241_2014_q5a",
+      "Prob094_gatesv",
+      "Prob141_count_clock"
+    ],
+    "unique_full_plus_syn_source_aware_designs": 126,
+    "syn_bug_taxonomy": {
+      "op_swap": 14,
+      "swap_ternary": 10,
+      "off_by_one_literal": 3,
+      "swap_logical": 11,
+      "flip_equality": 10,
+      "flip_reset_polarity": 2
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "M0 Raw",
+    "score_latex": "$d$",
+    "information": "None"
+  },
+  {
+    "name": "M1 Original CC",
+    "score_latex": "$d-\\logit(q_{\\mathrm{CF}})$",
+    "information": "Content-free references"
+  },
+  {
+    "name": "M2 Batch calibration",
+    "score_latex": "$d-\\logit(\\overline{\\sigma(d)})$",
+    "information": "Unlabeled target batch"
+  },
+  {
+    "name": "M3 Prior matching",
+    "score_latex": "$d-\\tau$",
+    "information": "Unlabeled target batch and assumed prior"
+  },
+  {
+    "name": "M4 Intercept",
+    "score_latex": "$d+b$",
+    "information": "Independent labeled calibration split"
+  },
+  {
+    "name": "M5 Regularized Platt",
+    "score_latex": "$ad+b$",
+    "information": "Independent labeled calibration split"
+  }
+]

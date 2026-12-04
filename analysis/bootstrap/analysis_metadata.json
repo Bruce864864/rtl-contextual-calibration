@@ -1,0 +1,13 @@
+{
+  "source": "results/final_test/final_test_bootstrap_input.json",
+  "n_cases": 118,
+  "families": 28,
+  "n_draws": 10000,
+  "seed": 211,
+  "bootstrap": "Whole-family weighted re-sampling, equivalent to duplicating rows; M2/M3 refitted using weighted target scores, M1/M4/M5 fixed. M3 solved by 60 bisection steps (same objective as frozen brentq). All comparisons pointwise; no multiplicity correction.",
+  "accuracy_note": "Accuracy equals BA in balanced complete-pair resamples.",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0"
+}

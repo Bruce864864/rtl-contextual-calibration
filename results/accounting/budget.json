@@ -1,0 +1,17 @@
+{
+  "currency": "USD",
+  "stage": "final_test",
+  "budget_kind": "stage_local_estimate_gate",
+  "limit_usd": 2.0,
+  "prior_cumulative_estimate_usd": "0.87361350",
+  "prior_attempts": 332,
+  "attempt_limit": 504,
+  "automatic_retry_limit": 0,
+  "spent_usd": 1.3533565,
+  "request_count": 504,
+  "conservative_accrual_usd": 1.42465,
+  "stage_estimated_cost_usd": "1.35335650",
+  "cumulative_estimated_cost_usd": "2.22697000",
+  "cumulative_attempts": 836,
+  "stage_attempts_without_usage": 1
+}

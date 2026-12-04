@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "fit_stage": "calibration",
+  "status": "frozen_for_future_final_test",
+  "source_split_sha256": "46ee2b138a63b091ca4a94815a043a0a25b99c9d04bbe05b71d97c9b1a5cfbc6",
+  "calibration_request_plan_sha256": "ccb6952e1d78a392444f5366bc4885bc6f00771f0dc509974a89229f6937ec92",
+  "calibration_predictions_sha256": "b92fd7eb4a7905855adb9a7a7aad173dd8852f9b3d79e91278a67a902328dc8c",
+  "fit_cohort_sha256": "05aa17e1eda8cb022ea87c830392178584a728fad3ac9d86e984d9e82ce9f244",
+  "optimizer_convergence_sha256": "497f229a13a4d1e825f40c64197e06ed76ba478beea5aaeccf436a6cbd82ce62",
+  "frozen_phase1_implementation_sha256": "254598cd86c7a0e7276e6975d2983d128648cd8c0795af8423b9b2d10425a831",
+  "prompt_order": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "positive_label": "B",
+  "regularization": 0.01,
+  "platt_min_a": 1e-08,
+  "method": "L-BFGS-B",
+  "options": {
+    "gtol": 1e-09,
+    "ftol": 1e-13
+  },
+  "n_pairs": 23,
+  "n_families": 17,
+  "n_unique_RTL_per_prompt": 46,
+  "n_correct_per_prompt": 23,
+  "n_buggy_per_prompt": 23,
+  "parameters": {
+    "M4": {
+      "P1": {
+        "a": 1.0,
+        "b": -0.00043479808352646625
+      },
+      "P2": {
+        "a": 1.0,
+        "b": -0.013899827033728013
+      },
+      "P3": {
+        "a": 1.0,
+        "b": 1.0360231905997568
+      },
+      "P4": {
+        "a": 1.0,
+        "b": -0.6265943344972831
+      }
+    },
+    "M5": {
+      "P1": {
+        "a": 1.020409059024939,
+        "b": -0.00038882593144922334
+      },
+      "P2": {
+        "a": 1.091955163821981,
+        "b": -0.010228661952013753
+      },
+      "P3": {
+        "a": 0.372595746113342,
+        "b": 0.45953779429853653
+      },
+      "P4": {
+        "a": 0.6925586049330575,
+        "b": -0.5779197039918004
+      }
+    }
+  }
+}

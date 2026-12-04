@@ -1,0 +1,603 @@
+{
+  "http_success": 56,
+  "completed_api_responses": 56,
+  "valid_references": 12,
+  "references_attempted": 12,
+  "rtl_attempted": 44,
+  "rtl_candidate_coverage": {
+    "value": 0.3359375,
+    "denominator": 128,
+    "numerator": 43
+  },
+  "rtl_candidate_coverage_among_attempted": {
+    "value": 0.9772727272727273,
+    "denominator": 44,
+    "numerator": 43
+  },
+  "coverage_by_true_label": {
+    "A": {
+      "value": 0.3125,
+      "denominator": 64,
+      "numerator": 20
+    },
+    "B": {
+      "value": 0.359375,
+      "denominator": 64,
+      "numerator": 23
+    }
+  },
+  "coverage_among_attempted_by_true_label": {
+    "A": {
+      "value": 1.0,
+      "denominator": 20,
+      "numerator": 20
+    },
+    "B": {
+      "value": 0.9583333333333334,
+      "denominator": 24,
+      "numerator": 23
+    }
+  },
+  "joint_pair_count": 0,
+  "joint_pairs": [],
+  "joint_family_count": 0,
+  "excluded_from_common_pair": [
+    "P010",
+    "P015",
+    "P019",
+    "P029",
+    "P041",
+    "P048",
+    "P056",
+    "P060",
+    "P064",
+    "P065",
+    "P073",
+    "P075",
+    "P088",
+    "P092",
+    "P100",
+    "P109"
+  ],
+  "candidate_status_counts": {
+    "ok": 55,
+    "missing_ab_candidate": 1,
+    "not_sent": 84
+  },
+  "usage": {
+    "content_free": {
+      "input_tokens": {
+        "total_reported": 20058,
+        "requests_reporting": 12
+      },
+      "cached_tokens": {
+        "total_reported": 0,
+        "requests_reporting": 12
+      },
+      "cache_write_tokens": {
+        "total_reported": 20022,
+        "requests_reporting": 12
+      },
+      "output_tokens": {
+        "total_reported": 60,
+        "requests_reporting": 12
+      },
+      "reasoning_tokens": {
+        "total_reported": 0,
+        "requests_reporting": 12
+      },
+      "total_tokens": {
+        "total_reported": 20118,
+        "requests_reporting": 12
+      },
+      "attempts": 12,
+      "estimated_cost_usd": "0.02536350"
+    },
+    "pilot": {
+      "input_tokens": {
+        "total_reported": 94721,
+        "requests_reporting": 44
+      },
+      "cached_tokens": {
+        "total_reported": 0,
+        "requests_reporting": 44
+      },
+      "cache_write_tokens": {
+        "total_reported": 94589,
+        "requests_reporting": 44
+      },
+      "output_tokens": {
+        "total_reported": 220,
+        "requests_reporting": 44
+      },
+      "reasoning_tokens": {
+        "total_reported": 0,
+        "requests_reporting": 44
+      },
+      "total_tokens": {
+        "total_reported": 94941,
+        "requests_reporting": 44
+      },
+      "attempts": 44,
+      "estimated_cost_usd": "0.11946825"
+    },
+    "overall": {
+      "input_tokens": {
+        "total_reported": 114779,
+        "requests_reporting": 56
+      },
+      "cached_tokens": {
+        "total_reported": 0,
+        "requests_reporting": 56
+      },
+      "cache_write_tokens": {
+        "total_reported": 114611,
+        "requests_reporting": 56
+      },
+      "output_tokens": {
+        "total_reported": 280,
+        "requests_reporting": 56
+      },
+      "reasoning_tokens": {
+        "total_reported": 0,
+        "requests_reporting": 56
+      },
+      "total_tokens": {
+        "total_reported": 115059,
+        "requests_reporting": 56
+      },
+      "attempts": 56,
+      "estimated_cost_usd": "0.14483175"
+    }
+  },
+  "metrics_by_prompt": {
+    "P1": {
+      "scheduled": 32,
+      "attempted": 10,
+      "eligible_raw": 9,
+      "eligible_by_label": {
+        "A": 3,
+        "B": 6
+      },
+      "accuracy": {
+        "value": 1.0,
+        "denominator": 9,
+        "numerator": 9
+      },
+      "balanced_accuracy": {
+        "value": 1.0,
+        "denominator": {
+          "A": 3,
+          "B": 6
+        }
+      },
+      "macro_f1": {
+        "value": 1.0,
+        "denominator": {
+          "F1_A": 6,
+          "F1_B": 12,
+          "queries": 9
+        }
+      },
+      "auroc": {
+        "value": 1.0,
+        "denominator": 18,
+        "queries": 9,
+        "A": 3,
+        "B": 6
+      },
+      "pair_accuracy": {
+        "value": null,
+        "denominator": 0,
+        "numerator": 0
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 6,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.0,
+        "denominator": 3,
+        "numerator": 0
+      },
+      "buggy_prediction_rate": {
+        "value": 0.6666666666666666,
+        "denominator": 9,
+        "numerator": 6
+      },
+      "confusion_matrix": {
+        "TN": 3,
+        "FP": 0,
+        "FN": 0,
+        "TP": 6,
+        "denominator": 9,
+        "row_A": 3,
+        "row_B": 6
+      },
+      "brier_score": {
+        "value": 0.009693278541034418,
+        "denominator": 9
+      },
+      "nll": {
+        "value": 0.03889711941829058,
+        "denominator": 9
+      },
+      "candidate_coverage": {
+        "value": 0.28125,
+        "denominator": 32,
+        "numerator": 9
+      },
+      "candidate_coverage_among_attempted": {
+        "value": 0.9,
+        "denominator": 10,
+        "numerator": 9
+      },
+      "coverage_by_true_label": {
+        "A": {
+          "value": 0.1875,
+          "denominator": 16,
+          "numerator": 3
+        },
+        "B": {
+          "value": 0.375,
+          "denominator": 16,
+          "numerator": 6
+        }
+      },
+      "coverage_among_attempted_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 3,
+          "numerator": 3
+        },
+        "B": {
+          "value": 0.8571428571428571,
+          "denominator": 7,
+          "numerator": 6
+        }
+      },
+      "generated_argmax_agreement": {
+        "value": 1.0,
+        "denominator": 9,
+        "numerator": 9
+      }
+    },
+    "P2": {
+      "scheduled": 32,
+      "attempted": 12,
+      "eligible_raw": 12,
+      "eligible_by_label": {
+        "A": 7,
+        "B": 5
+      },
+      "accuracy": {
+        "value": 0.8333333333333334,
+        "denominator": 12,
+        "numerator": 10
+      },
+      "balanced_accuracy": {
+        "value": 0.8571428571428572,
+        "denominator": {
+          "A": 7,
+          "B": 5
+        }
+      },
+      "macro_f1": {
+        "value": 0.8333333333333334,
+        "denominator": {
+          "F1_A": 12,
+          "F1_B": 12,
+          "queries": 12
+        }
+      },
+      "auroc": {
+        "value": 1.0,
+        "denominator": 35,
+        "queries": 12,
+        "A": 7,
+        "B": 5
+      },
+      "pair_accuracy": {
+        "value": 0.6666666666666666,
+        "denominator": 3,
+        "numerator": 2
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 5,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.2857142857142857,
+        "denominator": 7,
+        "numerator": 2
+      },
+      "buggy_prediction_rate": {
+        "value": 0.5833333333333334,
+        "denominator": 12,
+        "numerator": 7
+      },
+      "confusion_matrix": {
+        "TN": 5,
+        "FP": 2,
+        "FN": 0,
+        "TP": 5,
+        "denominator": 12,
+        "row_A": 7,
+        "row_B": 5
+      },
+      "brier_score": {
+        "value": 0.16564430601916294,
+        "denominator": 12
+      },
+      "nll": {
+        "value": 1.6657888057151962,
+        "denominator": 12
+      },
+      "candidate_coverage": {
+        "value": 0.375,
+        "denominator": 32,
+        "numerator": 12
+      },
+      "candidate_coverage_among_attempted": {
+        "value": 1.0,
+        "denominator": 12,
+        "numerator": 12
+      },
+      "coverage_by_true_label": {
+        "A": {
+          "value": 0.4375,
+          "denominator": 16,
+          "numerator": 7
+        },
+        "B": {
+          "value": 0.3125,
+          "denominator": 16,
+          "numerator": 5
+        }
+      },
+      "coverage_among_attempted_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 7,
+          "numerator": 7
+        },
+        "B": {
+          "value": 1.0,
+          "denominator": 5,
+          "numerator": 5
+        }
+      },
+      "generated_argmax_agreement": {
+        "value": 1.0,
+        "denominator": 12,
+        "numerator": 12
+      }
+    },
+    "P3": {
+      "scheduled": 32,
+      "attempted": 8,
+      "eligible_raw": 8,
+      "eligible_by_label": {
+        "A": 3,
+        "B": 5
+      },
+      "accuracy": {
+        "value": 0.875,
+        "denominator": 8,
+        "numerator": 7
+      },
+      "balanced_accuracy": {
+        "value": 0.8333333333333333,
+        "denominator": {
+          "A": 3,
+          "B": 5
+        }
+      },
+      "macro_f1": {
+        "value": 0.8545454545454545,
+        "denominator": {
+          "F1_A": 5,
+          "F1_B": 11,
+          "queries": 8
+        }
+      },
+      "auroc": {
+        "value": 1.0,
+        "denominator": 15,
+        "queries": 8,
+        "A": 3,
+        "B": 5
+      },
+      "pair_accuracy": {
+        "value": 1.0,
+        "denominator": 1,
+        "numerator": 1
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 5,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.3333333333333333,
+        "denominator": 3,
+        "numerator": 1
+      },
+      "buggy_prediction_rate": {
+        "value": 0.75,
+        "denominator": 8,
+        "numerator": 6
+      },
+      "confusion_matrix": {
+        "TN": 2,
+        "FP": 1,
+        "FN": 0,
+        "TP": 5,
+        "denominator": 8,
+        "row_A": 3,
+        "row_B": 5
+      },
+      "brier_score": {
+        "value": 0.12874579772497985,
+        "denominator": 8
+      },
+      "nll": {
+        "value": 0.7785971006586123,
+        "denominator": 8
+      },
+      "candidate_coverage": {
+        "value": 0.25,
+        "denominator": 32,
+        "numerator": 8
+      },
+      "candidate_coverage_among_attempted": {
+        "value": 1.0,
+        "denominator": 8,
+        "numerator": 8
+      },
+      "coverage_by_true_label": {
+        "A": {
+          "value": 0.1875,
+          "denominator": 16,
+          "numerator": 3
+        },
+        "B": {
+          "value": 0.3125,
+          "denominator": 16,
+          "numerator": 5
+        }
+      },
+      "coverage_among_attempted_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 3,
+          "numerator": 3
+        },
+        "B": {
+          "value": 1.0,
+          "denominator": 5,
+          "numerator": 5
+        }
+      },
+      "generated_argmax_agreement": {
+        "value": 1.0,
+        "denominator": 8,
+        "numerator": 8
+      }
+    },
+    "P4": {
+      "scheduled": 32,
+      "attempted": 14,
+      "eligible_raw": 14,
+      "eligible_by_label": {
+        "A": 7,
+        "B": 7
+      },
+      "accuracy": {
+        "value": 0.9285714285714286,
+        "denominator": 14,
+        "numerator": 13
+      },
+      "balanced_accuracy": {
+        "value": 0.9285714285714286,
+        "denominator": {
+          "A": 7,
+          "B": 7
+        }
+      },
+      "macro_f1": {
+        "value": 0.9282051282051282,
+        "denominator": {
+          "F1_A": 13,
+          "F1_B": 15,
+          "queries": 14
+        }
+      },
+      "auroc": {
+        "value": 1.0,
+        "denominator": 49,
+        "queries": 14,
+        "A": 7,
+        "B": 7
+      },
+      "pair_accuracy": {
+        "value": 0.5,
+        "denominator": 2,
+        "numerator": 1
+      },
+      "false_acceptance_rate": {
+        "value": 0.0,
+        "denominator": 7,
+        "numerator": 0
+      },
+      "false_rejection_rate": {
+        "value": 0.14285714285714285,
+        "denominator": 7,
+        "numerator": 1
+      },
+      "buggy_prediction_rate": {
+        "value": 0.5714285714285714,
+        "denominator": 14,
+        "numerator": 8
+      },
+      "confusion_matrix": {
+        "TN": 6,
+        "FP": 1,
+        "FN": 0,
+        "TP": 7,
+        "denominator": 14,
+        "row_A": 7,
+        "row_B": 7
+      },
+      "brier_score": {
+        "value": 0.08160067089315481,
+        "denominator": 14
+      },
+      "nll": {
+        "value": 0.725194905527335,
+        "denominator": 14
+      },
+      "candidate_coverage": {
+        "value": 0.4375,
+        "denominator": 32,
+        "numerator": 14
+      },
+      "candidate_coverage_among_attempted": {
+        "value": 1.0,
+        "denominator": 14,
+        "numerator": 14
+      },
+      "coverage_by_true_label": {
+        "A": {
+          "value": 0.4375,
+          "denominator": 16,
+          "numerator": 7
+        },
+        "B": {
+          "value": 0.4375,
+          "denominator": 16,
+          "numerator": 7
+        }
+      },
+      "coverage_among_attempted_by_true_label": {
+        "A": {
+          "value": 1.0,
+          "denominator": 7,
+          "numerator": 7
+        },
+        "B": {
+          "value": 1.0,
+          "denominator": 7,
+          "numerator": 7
+        }
+      },
+      "generated_argmax_agreement": {
+        "value": 1.0,
+        "denominator": 14,
+        "numerator": 14
+      }
+    }
+  }
+}

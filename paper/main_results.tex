@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Final-test results on 472 case--prompt evaluations. Error counts are pooled and scores are averaged across prompts. Bold marks the best observed value for accuracy, Brier, and NLL.}
+\label{tab:main}
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Acc. (\%) & False rejections & False acceptances & Brier & NLL \\
+\midrule
+Raw & 95.97 & 15 & 4 & 0.03589 & 0.29848 \\
+Original CC & \textbf{97.46} & 8 & 4 & \textbf{0.02447} & 0.21095 \\
+Batch calibration & 95.97 & 15 & 4 & 0.03545 & 0.29572 \\
+Prior matching & 97.25 & 7 & 6 & 0.02534 & \textbf{0.20031} \\
+Intercept & 95.55 & 17 & 4 & 0.03726 & 0.30273 \\
+Regularized Platt & 95.55 & 17 & 4 & 0.03541 & 0.23481 \\
+\bottomrule
+\end{tabular}
+\end{table}

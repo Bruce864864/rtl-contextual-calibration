@@ -1,0 +1,894 @@
+{
+  "split": "calibration",
+  "pairs": [
+    "P007",
+    "P008",
+    "P011",
+    "P035",
+    "P039",
+    "P042",
+    "P043",
+    "P051",
+    "P053",
+    "P054",
+    "P059",
+    "P062",
+    "P066",
+    "P067",
+    "P070",
+    "P077",
+    "P078",
+    "P080",
+    "P085",
+    "P086",
+    "P111",
+    "P115",
+    "P116"
+  ],
+  "families": [
+    "P007",
+    "P008",
+    "P011",
+    "P035",
+    "P039",
+    "P051",
+    "P053",
+    "P054",
+    "P059",
+    "P066",
+    "P067",
+    "P070",
+    "P077",
+    "P078",
+    "P085",
+    "P086",
+    "P115"
+  ],
+  "cases": [
+    {
+      "case_id": "C013",
+      "pair_id": "P007",
+      "family_id": "P007",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -17.091755,
+        "P2": -15.977383,
+        "P3": -17.946312,
+        "P4": -17.25428
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-142",
+        "P2": "calibration-030",
+        "P3": "calibration-022",
+        "P4": "calibration-075"
+      }
+    },
+    {
+      "case_id": "C014",
+      "pair_id": "P007",
+      "family_id": "P007",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 18.248623,
+        "P2": 17.618885,
+        "P3": 16.978756,
+        "P4": 18.930069
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-105",
+        "P2": "calibration-188",
+        "P3": "calibration-004",
+        "P4": "calibration-044"
+      }
+    },
+    {
+      "case_id": "C015",
+      "pair_id": "P008",
+      "family_id": "P008",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 16.235557,
+        "P2": 18.032885999999998,
+        "P3": 15.806797,
+        "P4": 15.703072
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-116",
+        "P2": "calibration-040",
+        "P3": "calibration-005",
+        "P4": "calibration-051"
+      }
+    },
+    {
+      "case_id": "C016",
+      "pair_id": "P008",
+      "family_id": "P008",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -15.721085,
+        "P2": -14.943329,
+        "P3": -14.959755,
+        "P4": -16.339073
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-037",
+        "P2": "calibration-134",
+        "P3": "calibration-001",
+        "P4": "calibration-088"
+      }
+    },
+    {
+      "case_id": "C021",
+      "pair_id": "P011",
+      "family_id": "P011",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 16.525665,
+        "P2": 15.158115,
+        "P3": 16.736801,
+        "P4": 16.479187
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-154",
+        "P2": "calibration-150",
+        "P3": "calibration-073",
+        "P4": "calibration-045"
+      }
+    },
+    {
+      "case_id": "C022",
+      "pair_id": "P011",
+      "family_id": "P011",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -13.339439,
+        "P2": -6.927487,
+        "P3": -11.597725,
+        "P4": -4.520287000000001
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-126",
+        "P2": "calibration-057",
+        "P3": "calibration-006",
+        "P4": "calibration-068"
+      }
+    },
+    {
+      "case_id": "C069",
+      "pair_id": "P035",
+      "family_id": "P035",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 14.65662,
+        "P2": 14.851783000000001,
+        "P3": 15.536079,
+        "P4": 16.223186
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-161",
+        "P2": "calibration-177",
+        "P3": "calibration-127",
+        "P4": "calibration-095"
+      }
+    },
+    {
+      "case_id": "C070",
+      "pair_id": "P035",
+      "family_id": "P035",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -13.980648,
+        "P2": -16.029574999999998,
+        "P3": -13.270660000000001,
+        "P4": -15.940456
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-143",
+        "P2": "calibration-041",
+        "P3": "calibration-035",
+        "P4": "calibration-036"
+      }
+    },
+    {
+      "case_id": "C077",
+      "pair_id": "P039",
+      "family_id": "P039",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 18.524712,
+        "P2": 17.324104,
+        "P3": 16.188045,
+        "P4": 17.271473
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-056",
+        "P2": "calibration-158",
+        "P3": "calibration-168",
+        "P4": "calibration-104"
+      }
+    },
+    {
+      "case_id": "C078",
+      "pair_id": "P039",
+      "family_id": "P039",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -16.665085,
+        "P2": -16.425753999999998,
+        "P3": -16.936539,
+        "P4": -14.996803
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-098",
+        "P2": "calibration-170",
+        "P3": "calibration-048",
+        "P4": "calibration-034"
+      }
+    },
+    {
+      "case_id": "C083",
+      "pair_id": "P042",
+      "family_id": "P039",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -15.970215,
+        "P2": -16.075481,
+        "P3": -16.922981,
+        "P4": -15.118958
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-065",
+        "P2": "calibration-139",
+        "P3": "calibration-102",
+        "P4": "calibration-059"
+      }
+    },
+    {
+      "case_id": "C084",
+      "pair_id": "P042",
+      "family_id": "P039",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 15.317054,
+        "P2": 17.099914,
+        "P3": 16.964447,
+        "P4": 15.781185
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-017",
+        "P2": "calibration-087",
+        "P3": "calibration-166",
+        "P4": "calibration-122"
+      }
+    },
+    {
+      "case_id": "C085",
+      "pair_id": "P043",
+      "family_id": "P039",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -15.201004,
+        "P2": -15.453041,
+        "P3": -13.864246,
+        "P4": -15.056862
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-137",
+        "P2": "calibration-067",
+        "P3": "calibration-025",
+        "P4": "calibration-007"
+      }
+    },
+    {
+      "case_id": "C086",
+      "pair_id": "P043",
+      "family_id": "P039",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 18.549278,
+        "P2": 16.796722,
+        "P3": 17.209953,
+        "P4": 18.517723
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-123",
+        "P2": "calibration-189",
+        "P3": "calibration-163",
+        "P4": "calibration-149"
+      }
+    },
+    {
+      "case_id": "C101",
+      "pair_id": "P051",
+      "family_id": "P051",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 15.704388,
+        "P2": 16.511818,
+        "P3": 15.420692,
+        "P4": 12.916442
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-063",
+        "P2": "calibration-096",
+        "P3": "calibration-084",
+        "P4": "calibration-062"
+      }
+    },
+    {
+      "case_id": "C102",
+      "pair_id": "P051",
+      "family_id": "P051",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -16.583584,
+        "P2": -19.219227,
+        "P3": -16.603668,
+        "P4": -16.329307
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-138",
+        "P2": "calibration-010",
+        "P3": "calibration-133",
+        "P4": "calibration-071"
+      }
+    },
+    {
+      "case_id": "C105",
+      "pair_id": "P053",
+      "family_id": "P053",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 11.986161,
+        "P2": 12.615967,
+        "P3": 13.488147999999999,
+        "P4": 12.897621000000001
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-117",
+        "P2": "calibration-141",
+        "P3": "calibration-081",
+        "P4": "calibration-144"
+      }
+    },
+    {
+      "case_id": "C106",
+      "pair_id": "P053",
+      "family_id": "P053",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -15.37759,
+        "P2": -17.29142,
+        "P3": -13.046424,
+        "P4": -14.322044
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-066",
+        "P2": "calibration-135",
+        "P3": "calibration-112",
+        "P4": "calibration-050"
+      }
+    },
+    {
+      "case_id": "C107",
+      "pair_id": "P054",
+      "family_id": "P054",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -16.560871,
+        "P2": -15.051516999999999,
+        "P3": -16.707157,
+        "P4": -14.855967999999999
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-187",
+        "P2": "calibration-032",
+        "P3": "calibration-120",
+        "P4": "calibration-119"
+      }
+    },
+    {
+      "case_id": "C108",
+      "pair_id": "P054",
+      "family_id": "P054",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 6.530933999999999,
+        "P2": 4.789818,
+        "P3": -5.590305000000001,
+        "P4": 8.173458
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-055",
+        "P2": "calibration-152",
+        "P3": "calibration-131",
+        "P4": "calibration-182"
+      }
+    },
+    {
+      "case_id": "C117",
+      "pair_id": "P059",
+      "family_id": "P059",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -14.768856,
+        "P2": -16.027943,
+        "P3": -15.441116,
+        "P4": -14.660839
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-100",
+        "P2": "calibration-053",
+        "P3": "calibration-064",
+        "P4": "calibration-191"
+      }
+    },
+    {
+      "case_id": "C118",
+      "pair_id": "P059",
+      "family_id": "P059",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 15.481758000000001,
+        "P2": 17.372352,
+        "P3": 17.153274,
+        "P4": 15.778
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-013",
+        "P2": "calibration-111",
+        "P3": "calibration-169",
+        "P4": "calibration-011"
+      }
+    },
+    {
+      "case_id": "C123",
+      "pair_id": "P062",
+      "family_id": "P039",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -16.585098,
+        "P2": -15.825191,
+        "P3": -16.10585,
+        "P4": -15.766269
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-078",
+        "P2": "calibration-148",
+        "P3": "calibration-153",
+        "P4": "calibration-076"
+      }
+    },
+    {
+      "case_id": "C124",
+      "pair_id": "P062",
+      "family_id": "P039",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 19.092155,
+        "P2": 17.899391,
+        "P3": 16.780323,
+        "P4": 18.582611
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-093",
+        "P2": "calibration-082",
+        "P3": "calibration-024",
+        "P4": "calibration-091"
+      }
+    },
+    {
+      "case_id": "C131",
+      "pair_id": "P066",
+      "family_id": "P066",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -13.165004999999999,
+        "P2": -14.613297,
+        "P3": -13.763447,
+        "P4": -12.771286
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-052",
+        "P2": "calibration-146",
+        "P3": "calibration-176",
+        "P4": "calibration-049"
+      }
+    },
+    {
+      "case_id": "C132",
+      "pair_id": "P066",
+      "family_id": "P066",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 17.231014,
+        "P2": 17.169624,
+        "P3": 16.39595,
+        "P4": 17.496441
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-175",
+        "P2": "calibration-018",
+        "P3": "calibration-132",
+        "P4": "calibration-092"
+      }
+    },
+    {
+      "case_id": "C133",
+      "pair_id": "P067",
+      "family_id": "P067",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 17.050376999999997,
+        "P2": 16.175915,
+        "P3": 18.609013,
+        "P4": 16.545966999999997
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-009",
+        "P2": "calibration-118",
+        "P3": "calibration-162",
+        "P4": "calibration-107"
+      }
+    },
+    {
+      "case_id": "C134",
+      "pair_id": "P067",
+      "family_id": "P067",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -13.010150999999999,
+        "P2": -14.978142,
+        "P3": -8.743595000000001,
+        "P4": -9.52116
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-101",
+        "P2": "calibration-028",
+        "P3": "calibration-015",
+        "P4": "calibration-021"
+      }
+    },
+    {
+      "case_id": "C139",
+      "pair_id": "P070",
+      "family_id": "P070",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -13.391475,
+        "P2": -13.864219,
+        "P3": -14.457001,
+        "P4": -14.582382
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-157",
+        "P2": "calibration-147",
+        "P3": "calibration-130",
+        "P4": "calibration-079"
+      }
+    },
+    {
+      "case_id": "C140",
+      "pair_id": "P070",
+      "family_id": "P070",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 16.911922,
+        "P2": 14.744003,
+        "P3": 15.861218,
+        "P4": 12.965408
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-029",
+        "P2": "calibration-046",
+        "P3": "calibration-020",
+        "P4": "calibration-090"
+      }
+    },
+    {
+      "case_id": "C153",
+      "pair_id": "P077",
+      "family_id": "P077",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 17.744152,
+        "P2": 16.338798,
+        "P3": 16.473979999999997,
+        "P4": 17.641083
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-115",
+        "P2": "calibration-026",
+        "P3": "calibration-140",
+        "P4": "calibration-167"
+      }
+    },
+    {
+      "case_id": "C154",
+      "pair_id": "P077",
+      "family_id": "P077",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -15.130535,
+        "P2": -17.040585,
+        "P3": -15.253082,
+        "P4": -13.275997
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-008",
+        "P2": "calibration-156",
+        "P3": "calibration-070",
+        "P4": "calibration-019"
+      }
+    },
+    {
+      "case_id": "C155",
+      "pair_id": "P078",
+      "family_id": "P078",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 16.900177,
+        "P2": 17.216846,
+        "P3": 17.627888,
+        "P4": 17.410477
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-069",
+        "P2": "calibration-110",
+        "P3": "calibration-164",
+        "P4": "calibration-016"
+      }
+    },
+    {
+      "case_id": "C156",
+      "pair_id": "P078",
+      "family_id": "P078",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -16.349895,
+        "P2": -12.920807,
+        "P3": -13.361277999999999,
+        "P4": -13.445948999999999
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-185",
+        "P2": "calibration-085",
+        "P3": "calibration-061",
+        "P4": "calibration-128"
+      }
+    },
+    {
+      "case_id": "C159",
+      "pair_id": "P080",
+      "family_id": "P066",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -15.155716,
+        "P2": -14.419868,
+        "P3": -14.85857,
+        "P4": -14.414031999999999
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-192",
+        "P2": "calibration-181",
+        "P3": "calibration-054",
+        "P4": "calibration-002"
+      }
+    },
+    {
+      "case_id": "C160",
+      "pair_id": "P080",
+      "family_id": "P066",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 17.046806,
+        "P2": 17.997826,
+        "P3": 17.326266999999998,
+        "P4": 17.138664
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-129",
+        "P2": "calibration-180",
+        "P3": "calibration-003",
+        "P4": "calibration-023"
+      }
+    },
+    {
+      "case_id": "C169",
+      "pair_id": "P085",
+      "family_id": "P085",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -14.985538,
+        "P2": -16.862938,
+        "P3": -17.518936,
+        "P4": -16.228508
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-174",
+        "P2": "calibration-060",
+        "P3": "calibration-136",
+        "P4": "calibration-172"
+      }
+    },
+    {
+      "case_id": "C170",
+      "pair_id": "P085",
+      "family_id": "P085",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 15.671966000000001,
+        "P2": 17.494617,
+        "P3": 16.48304,
+        "P4": 18.306217
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-113",
+        "P2": "calibration-038",
+        "P3": "calibration-183",
+        "P4": "calibration-074"
+      }
+    },
+    {
+      "case_id": "C171",
+      "pair_id": "P086",
+      "family_id": "P086",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 17.6586,
+        "P2": 17.834183,
+        "P3": 17.569423,
+        "P4": 17.223883999999998
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-077",
+        "P2": "calibration-186",
+        "P3": "calibration-106",
+        "P4": "calibration-033"
+      }
+    },
+    {
+      "case_id": "C172",
+      "pair_id": "P086",
+      "family_id": "P086",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -16.09391,
+        "P2": -16.178551,
+        "P3": -17.898205,
+        "P4": -16.515663
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-178",
+        "P2": "calibration-151",
+        "P3": "calibration-184",
+        "P4": "calibration-108"
+      }
+    },
+    {
+      "case_id": "C221",
+      "pair_id": "P111",
+      "family_id": "P066",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -17.645256,
+        "P2": -15.56498,
+        "P3": -13.832954,
+        "P4": -15.563587
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-124",
+        "P2": "calibration-173",
+        "P3": "calibration-031",
+        "P4": "calibration-160"
+      }
+    },
+    {
+      "case_id": "C222",
+      "pair_id": "P111",
+      "family_id": "P066",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 16.645008,
+        "P2": 15.98566,
+        "P3": 17.568077,
+        "P4": 16.976963
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-125",
+        "P2": "calibration-179",
+        "P3": "calibration-039",
+        "P4": "calibration-027"
+      }
+    },
+    {
+      "case_id": "C229",
+      "pair_id": "P115",
+      "family_id": "P115",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 17.19648,
+        "P2": 16.974911,
+        "P3": 15.930843,
+        "P4": 18.826435
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-089",
+        "P2": "calibration-058",
+        "P3": "calibration-103",
+        "P4": "calibration-043"
+      }
+    },
+    {
+      "case_id": "C230",
+      "pair_id": "P115",
+      "family_id": "P115",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -6.289295,
+        "P2": -3.8689609999999997,
+        "P3": -4.325428,
+        "P4": 0.9132619999999999
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-155",
+        "P2": "calibration-121",
+        "P3": "calibration-080",
+        "P4": "calibration-097"
+      }
+    },
+    {
+      "case_id": "C231",
+      "pair_id": "P116",
+      "family_id": "P066",
+      "true_label": "B",
+      "raw_log_odds_by_prompt": {
+        "P1": 16.680785999999998,
+        "P2": 17.519272,
+        "P3": 16.588337,
+        "P4": 16.685585
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-014",
+        "P2": "calibration-171",
+        "P3": "calibration-099",
+        "P4": "calibration-086"
+      }
+    },
+    {
+      "case_id": "C232",
+      "pair_id": "P116",
+      "family_id": "P066",
+      "true_label": "A",
+      "raw_log_odds_by_prompt": {
+        "P1": -13.281524000000001,
+        "P2": -12.406913999999999,
+        "P3": -13.02478,
+        "P4": -12.991321
+      },
+      "request_id_by_prompt": {
+        "P1": "calibration-159",
+        "P2": "calibration-190",
+        "P3": "calibration-165",
+        "P4": "calibration-083"
+      }
+    }
+  ],
+  "excluded_pairs": [
+    {
+      "pair_id": "P017",
+      "family_id": "P007",
+      "triggering_requests": [
+        {
+          "request_id": "calibration-114",
+          "case_id": "C034",
+          "prompt_id": "P4",
+          "candidate_extraction_status": "missing_ab_candidate",
+          "missing_candidate": "A",
+          "protocol_error": null
+        }
+      ]
+    }
+  ],
+  "complete_pair_rule": "Both siblings across P1, P2, P3, P4 require exact finite A/B scores"
+}

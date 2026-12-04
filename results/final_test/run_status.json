@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "started_at_utc": "2026-11-26T04:02:07.443+00:00",
+  "stage": "final_test",
+  "authorized_max_attempts": 504,
+  "automatic_retry_limit": 0,
+  "prior_attempts": 332,
+  "stop_reason": null,
+  "verified_request_bodies": 504,
+  "request_plan_sha256": "3617a8e9e8b793436181d8c01e04c281514b159a8f5be8418dc191285a04bf3d",
+  "supervised_parameters_sha256": "985b711993220d0dbbf57b19b2456a37c4651ffa8e32c338e2bbb46b0f1eaf86",
+  "stop_policy": "v2",
+  "gold_accessed_by_runner": false,
+  "attempts": 504,
+  "finished_at_utc": "2026-11-26T04:10:47.626+00:00"
+}

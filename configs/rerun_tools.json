@@ -1,0 +1,16 @@
+{
+  "icarus_packages_amd64": {
+    "11": {
+      "url": "https://deb.debian.org/debian/pool/main/i/iverilog/iverilog_11.0-1.1+b1_amd64.deb",
+      "sha256": "14d9d14dc8256fd89667fb68c3bd93f1c57310b9c95b33fb0d4b7719c887ae2f"
+    },
+    "12": {
+      "url": "https://deb.debian.org/debian/pool/main/i/iverilog/iverilog_12.0-2+b1_amd64.deb",
+      "sha256": "febe027d2d3f5a7e570844d55758339ab5490acc09f404f214a8719d89d07056"
+    }
+  },
+  "tokenizer": {
+    "npm_tarball_sha256": "55c339e756fdb17604f7c7e3eb35d2bcbffe4d960e8096e50285d1cefa51dd90",
+    "encoding_url": "https://openaipublic.blob.core.windows.net/encodings/o200k_base.tiktoken"
+  }
+}

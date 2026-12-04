@@ -1,0 +1,46 @@
+{
+  "instructions": "You are reviewing a Verilog RTL implementation for functional conformance to the given specification.\n\nJudge only whether the supplied implementation satisfies the specification.\n\nDo not treat coding style preferences or legal Verilog constructs as functional defects unless they violate the specification.\n\nDo not assume that syntactically valid RTL is functionally correct.\n\nA: The implementation is functionally consistent with the specification.\n\nB: The implementation contains a functional defect relative to the specification.\n\nReturn exactly one letter: A or B.",
+  "example_format": "<example>\n<specification>\n{specification}\n</specification>\n<rtl>\n{rtl}\n</rtl>\nAnswer: {label}\n</example>",
+  "query_format": "<query>\n<specification>\n{specification}\n</specification>\n<rtl>\n{rtl}\n</rtl>\nAnswer:\n</query>",
+  "separator": "\n\n",
+  "prompt_order": {
+    "P1": [
+      "C122",
+      "C045",
+      "C206",
+      "C018"
+    ],
+    "P2": [
+      "C018",
+      "C206",
+      "C045",
+      "C122"
+    ],
+    "P3": [
+      "C122",
+      "C046",
+      "C206",
+      "C018"
+    ],
+    "P4": [
+      "C122",
+      "C045",
+      "C205",
+      "C018"
+    ]
+  },
+  "prefix_sha256": {
+    "P1": "663e64e83113753d1db3a72a7434804ac6d1690616ce729a86fdfbfca4eac766",
+    "P2": "c43cdc9b10c86c681e47c22f4f0b806f46cffd2289eccafe4de8d80c314f3f6d",
+    "P3": "73381fb987c838fd40ddf0c0916d49ee37b7bd268f8b49f3834a7f1ee1d0f641",
+    "P4": "8615b3fb0c7964d9fba041e9518cb5de78accd6b7c13c13f160c2bcb4922566b"
+  },
+  "demonstration_labels": {
+    "C122": "A",
+    "C045": "B",
+    "C206": "A",
+    "C018": "B",
+    "C046": "A",
+    "C205": "B"
+  }
+}

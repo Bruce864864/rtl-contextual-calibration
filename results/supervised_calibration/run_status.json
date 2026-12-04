@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "started_at_utc": "2026-11-26T03:48:23.105+00:00",
+  "stage": "supervised_calibration",
+  "authorized_max_attempts": 192,
+  "automatic_retry_limit": 0,
+  "final_test_attempts": 0,
+  "pilot_references_reused": 12,
+  "stop_reason": null,
+  "calibration_requests_frozen": 192,
+  "final_test_requests_frozen": 504,
+  "request_plan_sha256": {
+    "calibration_request_plan.json": "ccb6952e1d78a392444f5366bc4885bc6f00771f0dc509974a89229f6937ec92",
+    "final_test_request_plan.json": "3617a8e9e8b793436181d8c01e04c281514b159a8f5be8418dc191285a04bf3d"
+  },
+  "attempts": 192,
+  "finished_at_utc": "2026-11-26T03:51:40.648+00:00"
+}

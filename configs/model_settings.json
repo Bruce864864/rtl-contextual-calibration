@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "reasoning": {
+    "effort": "none"
+  },
+  "top_p": 1,
+  "top_logprobs": 20,
+  "include": [
+    "message.output_text.logprobs"
+  ],
+  "max_output_tokens": 16,
+  "store": false,
+  "temperature": 0,
+  "service_tier": "default"
+}

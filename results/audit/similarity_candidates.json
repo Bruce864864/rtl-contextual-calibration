@@ -1,0 +1,880 @@
+[
+  {
+    "pairs": [
+      "P003",
+      "P005"
+    ],
+    "spec_cosine": 0.679614,
+    "max_sibling_rtl_cosine": 0.55116,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P004",
+      "P005"
+    ],
+    "spec_cosine": 0.812545,
+    "max_sibling_rtl_cosine": 0.442111,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P019",
+      "P029"
+    ],
+    "spec_cosine": 0.74627,
+    "max_sibling_rtl_cosine": 0.324758,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P034",
+      "P038"
+    ],
+    "spec_cosine": 0.7319,
+    "max_sibling_rtl_cosine": 0.717573,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P036",
+      "P037"
+    ],
+    "spec_cosine": 0.728574,
+    "max_sibling_rtl_cosine": 0.661725,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P036",
+      "P038"
+    ],
+    "spec_cosine": 0.787588,
+    "max_sibling_rtl_cosine": 0.775562,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P037",
+      "P038"
+    ],
+    "spec_cosine": 0.773963,
+    "max_sibling_rtl_cosine": 0.780361,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P038",
+      "P057"
+    ],
+    "spec_cosine": 0.697163,
+    "max_sibling_rtl_cosine": 0.598336,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P039",
+      "P042"
+    ],
+    "spec_cosine": 0.624003,
+    "max_sibling_rtl_cosine": 0.739221,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P039",
+      "P043"
+    ],
+    "spec_cosine": 0.78584,
+    "max_sibling_rtl_cosine": 0.743416,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P046",
+      "P050"
+    ],
+    "spec_cosine": 0.832944,
+    "max_sibling_rtl_cosine": 0.298192,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P046",
+      "P099"
+    ],
+    "spec_cosine": 0.723907,
+    "max_sibling_rtl_cosine": 0.453198,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P050",
+      "P093"
+    ],
+    "spec_cosine": 0.721274,
+    "max_sibling_rtl_cosine": 0.312038,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P050",
+      "P099"
+    ],
+    "spec_cosine": 0.933995,
+    "max_sibling_rtl_cosine": 0.496741,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P050",
+      "P101"
+    ],
+    "spec_cosine": 0.581807,
+    "max_sibling_rtl_cosine": 0.881199,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P066",
+      "P080"
+    ],
+    "spec_cosine": 0.695939,
+    "max_sibling_rtl_cosine": 0.351732,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P068",
+      "P072"
+    ],
+    "spec_cosine": 0.707496,
+    "max_sibling_rtl_cosine": 0.678326,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P069",
+      "P074"
+    ],
+    "spec_cosine": 0.680844,
+    "max_sibling_rtl_cosine": 0.083044,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P069",
+      "P082"
+    ],
+    "spec_cosine": 0.671258,
+    "max_sibling_rtl_cosine": 0.076004,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P069",
+      "P083"
+    ],
+    "spec_cosine": 0.696161,
+    "max_sibling_rtl_cosine": 0.076569,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P074",
+      "P079"
+    ],
+    "spec_cosine": 0.713143,
+    "max_sibling_rtl_cosine": 0.104545,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P074",
+      "P081"
+    ],
+    "spec_cosine": 0.864397,
+    "max_sibling_rtl_cosine": 0.525613,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P074",
+      "P082"
+    ],
+    "spec_cosine": 0.906335,
+    "max_sibling_rtl_cosine": 0.364521,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P074",
+      "P083"
+    ],
+    "spec_cosine": 0.860957,
+    "max_sibling_rtl_cosine": 0.381665,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P074",
+      "P095"
+    ],
+    "spec_cosine": 0.661391,
+    "max_sibling_rtl_cosine": 0.074964,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P074",
+      "P112"
+    ],
+    "spec_cosine": 0.67991,
+    "max_sibling_rtl_cosine": 0.06033,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P079",
+      "P081"
+    ],
+    "spec_cosine": 0.729547,
+    "max_sibling_rtl_cosine": 0.105544,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P079",
+      "P082"
+    ],
+    "spec_cosine": 0.699298,
+    "max_sibling_rtl_cosine": 0.088552,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P079",
+      "P083"
+    ],
+    "spec_cosine": 0.755074,
+    "max_sibling_rtl_cosine": 0.092716,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P079",
+      "P095"
+    ],
+    "spec_cosine": 0.670707,
+    "max_sibling_rtl_cosine": 0.213489,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P079",
+      "P112"
+    ],
+    "spec_cosine": 0.698665,
+    "max_sibling_rtl_cosine": 0.279955,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P081",
+      "P082"
+    ],
+    "spec_cosine": 0.953633,
+    "max_sibling_rtl_cosine": 0.54452,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P081",
+      "P083"
+    ],
+    "spec_cosine": 0.918788,
+    "max_sibling_rtl_cosine": 0.57013,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P081",
+      "P112"
+    ],
+    "spec_cosine": 0.66336,
+    "max_sibling_rtl_cosine": 0.099529,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P082",
+      "P083"
+    ],
+    "spec_cosine": 0.930436,
+    "max_sibling_rtl_cosine": 0.567874,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P082",
+      "P112"
+    ],
+    "spec_cosine": 0.671061,
+    "max_sibling_rtl_cosine": 0.050918,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P082",
+      "P114"
+    ],
+    "spec_cosine": 0.66607,
+    "max_sibling_rtl_cosine": 0.13181,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P083",
+      "P112"
+    ],
+    "spec_cosine": 0.684746,
+    "max_sibling_rtl_cosine": 0.053313,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P083",
+      "P114"
+    ],
+    "spec_cosine": 0.663994,
+    "max_sibling_rtl_cosine": 0.162187,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P087",
+      "P089"
+    ],
+    "spec_cosine": 0.30382,
+    "max_sibling_rtl_cosine": 0.927849,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P088",
+      "P100"
+    ],
+    "spec_cosine": 0.805996,
+    "max_sibling_rtl_cosine": 0.695027,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P089",
+      "P090"
+    ],
+    "spec_cosine": 0.28125,
+    "max_sibling_rtl_cosine": 0.734111,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P090",
+      "P091"
+    ],
+    "spec_cosine": 0.99048,
+    "max_sibling_rtl_cosine": 0.929363,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P093",
+      "P094"
+    ],
+    "spec_cosine": 0.592914,
+    "max_sibling_rtl_cosine": 0.797813,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P093",
+      "P099"
+    ],
+    "spec_cosine": 0.767785,
+    "max_sibling_rtl_cosine": 0.302457,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P094",
+      "P101"
+    ],
+    "spec_cosine": 0.809364,
+    "max_sibling_rtl_cosine": 0.356506,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P096",
+      "P097"
+    ],
+    "spec_cosine": 0.940263,
+    "max_sibling_rtl_cosine": 0.946547,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P099",
+      "P101"
+    ],
+    "spec_cosine": 0.616803,
+    "max_sibling_rtl_cosine": 0.901846,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P102",
+      "P110"
+    ],
+    "spec_cosine": 0.78947,
+    "max_sibling_rtl_cosine": 0.634381,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P105",
+      "P107"
+    ],
+    "spec_cosine": 0.718843,
+    "max_sibling_rtl_cosine": 0.642903,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P106",
+      "P113"
+    ],
+    "spec_cosine": 0.922194,
+    "max_sibling_rtl_cosine": 0.862188,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P110",
+      "P117"
+    ],
+    "spec_cosine": 0.851793,
+    "max_sibling_rtl_cosine": 0.684964,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P110",
+      "P120"
+    ],
+    "spec_cosine": 0.778716,
+    "max_sibling_rtl_cosine": 0.587955,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P112",
+      "P114"
+    ],
+    "spec_cosine": 0.711448,
+    "max_sibling_rtl_cosine": 0.067928,
+    "exact": false,
+    "join": false
+  },
+  {
+    "pairs": [
+      "P117",
+      "P120"
+    ],
+    "spec_cosine": 0.918278,
+    "max_sibling_rtl_cosine": 0.831468,
+    "exact": false,
+    "join": true
+  },
+  {
+    "pairs": [
+      "P001",
+      "P002"
+    ],
+    "join": true,
+    "reason": "ChipBench overlapping/non-overlapping sequence detectors"
+  },
+  {
+    "pairs": [
+      "P002",
+      "P012"
+    ],
+    "join": true,
+    "reason": "ChipBench overlapping/non-overlapping sequence detectors"
+  },
+  {
+    "pairs": [
+      "P012",
+      "P013"
+    ],
+    "join": true,
+    "reason": "ChipBench overlapping/non-overlapping sequence detectors"
+  },
+  {
+    "pairs": [
+      "P013",
+      "P014"
+    ],
+    "join": true,
+    "reason": "ChipBench overlapping/non-overlapping sequence detectors"
+  },
+  {
+    "pairs": [
+      "P003",
+      "P004"
+    ],
+    "join": true,
+    "reason": "ChipBench width converters with related data packing"
+  },
+  {
+    "pairs": [
+      "P004",
+      "P005"
+    ],
+    "join": true,
+    "reason": "ChipBench width converters with related data packing"
+  },
+  {
+    "pairs": [
+      "P007",
+      "P017"
+    ],
+    "join": true,
+    "reason": "ChipBench counter variants"
+  },
+  {
+    "pairs": [
+      "P019",
+      "P029"
+    ],
+    "join": true,
+    "reason": "vector bit reversal at different widths"
+  },
+  {
+    "pairs": [
+      "P034",
+      "P036"
+    ],
+    "join": true,
+    "reason": "related VerilogEval counter variants"
+  },
+  {
+    "pairs": [
+      "P036",
+      "P037"
+    ],
+    "join": true,
+    "reason": "related VerilogEval counter variants"
+  },
+  {
+    "pairs": [
+      "P037",
+      "P038"
+    ],
+    "join": true,
+    "reason": "related VerilogEval counter variants"
+  },
+  {
+    "pairs": [
+      "P038",
+      "P057"
+    ],
+    "join": true,
+    "reason": "related VerilogEval counter variants"
+  },
+  {
+    "pairs": [
+      "P057",
+      "P058"
+    ],
+    "join": true,
+    "reason": "related VerilogEval counter variants"
+  },
+  {
+    "pairs": [
+      "P093",
+      "P094"
+    ],
+    "join": true,
+    "reason": "related truth-table / Boolean minimization exercises"
+  },
+  {
+    "pairs": [
+      "P069",
+      "P074"
+    ],
+    "join": true,
+    "reason": "VerilogEval circuit schematic/diagram series"
+  },
+  {
+    "pairs": [
+      "P074",
+      "P079"
+    ],
+    "join": true,
+    "reason": "VerilogEval circuit schematic/diagram series"
+  },
+  {
+    "pairs": [
+      "P079",
+      "P081"
+    ],
+    "join": true,
+    "reason": "VerilogEval circuit schematic/diagram series"
+  },
+  {
+    "pairs": [
+      "P081",
+      "P082"
+    ],
+    "join": true,
+    "reason": "VerilogEval circuit schematic/diagram series"
+  },
+  {
+    "pairs": [
+      "P082",
+      "P083"
+    ],
+    "join": true,
+    "reason": "VerilogEval circuit schematic/diagram series"
+  },
+  {
+    "pairs": [
+      "P083",
+      "P095"
+    ],
+    "join": true,
+    "reason": "VerilogEval circuit schematic/diagram series"
+  },
+  {
+    "pairs": [
+      "P095",
+      "P112"
+    ],
+    "join": true,
+    "reason": "VerilogEval circuit schematic/diagram series"
+  },
+  {
+    "pairs": [
+      "P112",
+      "P114"
+    ],
+    "join": true,
+    "reason": "VerilogEval circuit schematic/diagram series"
+  },
+  {
+    "pairs": [
+      "P039",
+      "P042"
+    ],
+    "join": true,
+    "reason": "clock/reset/enable DFF variants"
+  },
+  {
+    "pairs": [
+      "P042",
+      "P043"
+    ],
+    "join": true,
+    "reason": "clock/reset/enable DFF variants"
+  },
+  {
+    "pairs": [
+      "P043",
+      "P062"
+    ],
+    "join": true,
+    "reason": "clock/reset/enable DFF variants"
+  },
+  {
+    "pairs": [
+      "P041",
+      "P048"
+    ],
+    "join": true,
+    "reason": "edge detection/capture and dual-edge variants"
+  },
+  {
+    "pairs": [
+      "P048",
+      "P056"
+    ],
+    "join": true,
+    "reason": "edge detection/capture and dual-edge variants"
+  },
+  {
+    "pairs": [
+      "P056",
+      "P065"
+    ],
+    "join": true,
+    "reason": "edge detection/capture and dual-edge variants"
+  },
+  {
+    "pairs": [
+      "P087",
+      "P089"
+    ],
+    "join": true,
+    "reason": "related VerilogEval FSM implementation variants"
+  },
+  {
+    "pairs": [
+      "P089",
+      "P090"
+    ],
+    "join": true,
+    "reason": "related VerilogEval FSM implementation variants"
+  },
+  {
+    "pairs": [
+      "P090",
+      "P091"
+    ],
+    "join": true,
+    "reason": "related VerilogEval FSM implementation variants"
+  },
+  {
+    "pairs": [
+      "P091",
+      "P096"
+    ],
+    "join": true,
+    "reason": "related VerilogEval FSM implementation variants"
+  },
+  {
+    "pairs": [
+      "P096",
+      "P097"
+    ],
+    "join": true,
+    "reason": "related VerilogEval FSM implementation variants"
+  },
+  {
+    "pairs": [
+      "P066",
+      "P080"
+    ],
+    "join": true,
+    "reason": "related FSM combinational or one-hot exercises"
+  },
+  {
+    "pairs": [
+      "P080",
+      "P111"
+    ],
+    "join": true,
+    "reason": "related FSM combinational or one-hot exercises"
+  },
+  {
+    "pairs": [
+      "P111",
+      "P116"
+    ],
+    "join": true,
+    "reason": "related FSM combinational or one-hot exercises"
+  },
+  {
+    "pairs": [
+      "P102",
+      "P110"
+    ],
+    "join": true,
+    "reason": "VerilogEval Lemmings progression"
+  },
+  {
+    "pairs": [
+      "P110",
+      "P117"
+    ],
+    "join": true,
+    "reason": "VerilogEval Lemmings progression"
+  },
+  {
+    "pairs": [
+      "P117",
+      "P120"
+    ],
+    "join": true,
+    "reason": "VerilogEval Lemmings progression"
+  },
+  {
+    "pairs": [
+      "P106",
+      "P113"
+    ],
+    "join": true,
+    "reason": "serial receiver / data assembly variants"
+  },
+  {
+    "pairs": [
+      "P113",
+      "P119"
+    ],
+    "join": true,
+    "reason": "serial receiver / data assembly variants"
+  }
+]

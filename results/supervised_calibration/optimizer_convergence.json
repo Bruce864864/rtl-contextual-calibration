@@ -1,0 +1,518 @@
+{
+  "M4": {
+    "P1": {
+      "optimizer": "L-BFGS-B",
+      "jacobian": true,
+      "options": {
+        "gtol": 1e-09,
+        "ftol": 1e-13
+      },
+      "initial_parameter_vector": [
+        0.0
+      ],
+      "initial_loss": 7.24169389624176e-05,
+      "initial_gradient": [
+        8.726690838782555e-06
+      ],
+      "parameter_boundaries": [
+        {
+          "lower": null,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        }
+      ],
+      "boundary_hit": false,
+      "solution_vector": [
+        -0.00043479808352646625
+      ],
+      "objective_loss": 7.241504193565395e-05,
+      "solver_reported_loss": 7.241504193565395e-05,
+      "gradient": [
+        -6.780315395136995e-10
+      ],
+      "gradient_inf_norm": 6.780315395136995e-10,
+      "projected_gradient": [
+        -6.780315395136995e-10
+      ],
+      "projected_gradient_inf_norm": 6.780315395136995e-10,
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 1,
+      "function_evaluations": 3,
+      "gradient_evaluations": 3,
+      "finite_parameters_loss_gradient": true,
+      "a": 1.0,
+      "b": -0.00043479808352646625,
+      "parameter_vector_order": [
+        "b"
+      ],
+      "nll_without_penalty": 7.241315144191958e-05,
+      "penalty": 1.8904937343828794e-09,
+      "min_raw_log_odds": -17.645256,
+      "max_raw_log_odds": 19.092155,
+      "min_calibrated_log_odds": -17.645690798083525,
+      "max_calibrated_log_odds": 19.091720201916477,
+      "min_probability": 2.1705702567614566e-08,
+      "max_probability": 0.9999999948882305,
+      "finite_scores_and_probabilities": true
+    },
+    "P2": {
+      "optimizer": "L-BFGS-B",
+      "jacobian": true,
+      "options": {
+        "gtol": 1e-09,
+        "ftol": 1e-13
+      },
+      "initial_parameter_vector": [
+        0.0
+      ],
+      "initial_loss": 0.0006508773257846779,
+      "initial_gradient": [
+        0.0002867965127459541
+      ],
+      "parameter_boundaries": [
+        {
+          "lower": null,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        }
+      ],
+      "boundary_hit": false,
+      "solution_vector": [
+        -0.013899827033728013
+      ],
+      "objective_loss": 0.0006488841734186148,
+      "solver_reported_loss": 0.0006488841734186148,
+      "gradient": [
+        -5.06425264679318e-11
+      ],
+      "gradient_inf_norm": 5.06425264679318e-11,
+      "projected_gradient": [
+        -5.06425264679318e-11
+      ],
+      "projected_gradient_inf_norm": 5.06425264679318e-11,
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 2,
+      "function_evaluations": 4,
+      "gradient_evaluations": 4,
+      "finite_parameters_loss_gradient": true,
+      "a": 1.0,
+      "b": -0.013899827033728013,
+      "parameter_vector_order": [
+        "b"
+      ],
+      "nll_without_penalty": 0.0006469521215029392,
+      "penalty": 1.932051915675561e-06,
+      "min_raw_log_odds": -19.219227,
+      "max_raw_log_odds": 18.032885999999998,
+      "min_calibrated_log_odds": -19.23312682703373,
+      "max_calibrated_log_odds": 18.01898617296627,
+      "min_probability": 4.437712342443694e-09,
+      "max_probability": 0.9999999850564518,
+      "finite_scores_and_probabilities": true
+    },
+    "P3": {
+      "optimizer": "L-BFGS-B",
+      "jacobian": true,
+      "options": {
+        "gtol": 1e-09,
+        "ftol": 1e-13
+      },
+      "initial_parameter_vector": [
+        0.0
+      ],
+      "initial_loss": 0.12189907152202376,
+      "initial_gradient": [
+        -0.021370574127312757
+      ],
+      "parameter_boundaries": [
+        {
+          "lower": null,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        }
+      ],
+      "boundary_hit": false,
+      "solution_vector": [
+        1.0360231905997568
+      ],
+      "objective_loss": 0.11077384987100292,
+      "solver_reported_loss": 0.11077384987100292,
+      "gradient": [
+        -1.4258039193748573e-13
+      ],
+      "gradient_inf_norm": 1.4258039193748573e-13,
+      "projected_gradient": [
+        -1.4258039193748573e-13
+      ],
+      "projected_gradient_inf_norm": 1.4258039193748573e-13,
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 4,
+      "function_evaluations": 5,
+      "gradient_evaluations": 5,
+      "finite_parameters_loss_gradient": true,
+      "a": 1.0,
+      "b": 1.0360231905997568,
+      "parameter_vector_order": [
+        "b"
+      ],
+      "nll_without_penalty": 0.10004040935639792,
+      "penalty": 0.010733440514605,
+      "min_raw_log_odds": -17.946312,
+      "max_raw_log_odds": 18.609013,
+      "min_calibrated_log_odds": -16.910288809400242,
+      "max_calibrated_log_odds": 19.645036190599757,
+      "min_probability": 4.528505119174189e-08,
+      "max_probability": 0.9999999970605289,
+      "finite_scores_and_probabilities": true
+    },
+    "P4": {
+      "optimizer": "L-BFGS-B",
+      "jacobian": true,
+      "options": {
+        "gtol": 1e-09,
+        "ftol": 1e-13
+      },
+      "initial_parameter_vector": [
+        0.0
+      ],
+      "initial_loss": 0.027430510698440665,
+      "initial_gradient": [
+        0.01574415776191198
+      ],
+      "parameter_boundaries": [
+        {
+          "lower": null,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        }
+      ],
+      "boundary_hit": false,
+      "solution_vector": [
+        -0.6265943344972831
+      ],
+      "objective_loss": 0.02247202741661361,
+      "solver_reported_loss": 0.02247202741661361,
+      "gradient": [
+        -1.097101576252868e-11
+      ],
+      "gradient_inf_norm": 1.097101576252868e-11,
+      "projected_gradient": [
+        -1.097101576252868e-11
+      ],
+      "projected_gradient_inf_norm": 1.097101576252868e-11,
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 4,
+      "function_evaluations": 5,
+      "gradient_evaluations": 5,
+      "finite_parameters_loss_gradient": true,
+      "a": 1.0,
+      "b": -0.6265943344972831,
+      "parameter_vector_order": [
+        "b"
+      ],
+      "nll_without_penalty": 0.018545822816372678,
+      "penalty": 0.003926204600240931,
+      "min_raw_log_odds": -17.25428,
+      "max_raw_log_odds": 18.930069,
+      "min_calibrated_log_odds": -17.880874334497285,
+      "max_calibrated_log_odds": 18.303474665502716,
+      "min_probability": 1.7156746621995022e-08,
+      "max_probability": 0.9999999887564891,
+      "finite_scores_and_probabilities": true
+    }
+  },
+  "M5": {
+    "P1": {
+      "optimizer": "L-BFGS-B",
+      "jacobian": true,
+      "options": {
+        "gtol": 1e-09,
+        "ftol": 1e-13
+      },
+      "initial_parameter_vector": [
+        1.0,
+        0.0
+      ],
+      "initial_loss": 7.24169389624176e-05,
+      "initial_gradient": [
+        -0.0004658292387037776,
+        8.726690838782555e-06
+      ],
+      "parameter_boundaries": [
+        {
+          "lower": 1e-08,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        },
+        {
+          "lower": null,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        }
+      ],
+      "boundary_hit": false,
+      "solution_vector": [
+        1.020409059024939,
+        -0.00038882593144922334
+      ],
+      "objective_loss": 6.767479748486874e-05,
+      "solver_reported_loss": 6.767479748486874e-05,
+      "gradient": [
+        -1.8360445000302483e-12,
+        4.042614973922805e-12
+      ],
+      "gradient_inf_norm": 4.042614973922805e-12,
+      "projected_gradient": [
+        -1.8360445000302483e-12,
+        4.042614973922805e-12
+      ],
+      "projected_gradient_inf_norm": 4.042614973922805e-12,
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 4,
+      "function_evaluations": 5,
+      "gradient_evaluations": 5,
+      "finite_parameters_loss_gradient": true,
+      "a": 1.020409059024939,
+      "b": -0.00038882593144922334,
+      "parameter_vector_order": [
+        "a",
+        "b"
+      ],
+      "nll_without_penalty": 6.35079887259846e-05,
+      "penalty": 4.1668087588841375e-06,
+      "min_raw_log_odds": -17.645256,
+      "max_raw_log_odds": 19.092155,
+      "min_calibrated_log_odds": -18.00576789714561,
+      "max_calibrated_log_odds": 19.48141909237684,
+      "min_probability": 1.514238741268221e-08,
+      "max_probability": 0.9999999965379991,
+      "finite_scores_and_probabilities": true
+    },
+    "P2": {
+      "optimizer": "L-BFGS-B",
+      "jacobian": true,
+      "options": {
+        "gtol": 1e-09,
+        "ftol": 1e-13
+      },
+      "initial_parameter_vector": [
+        1.0,
+        0.0
+      ],
+      "initial_loss": 0.0006508773257846779,
+      "initial_gradient": [
+        -0.0027309673090456493,
+        0.0002867965127459541
+      ],
+      "parameter_boundaries": [
+        {
+          "lower": 1e-08,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        },
+        {
+          "lower": null,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        }
+      ],
+      "boundary_hit": false,
+      "solution_vector": [
+        1.091955163821981,
+        -0.010228661952013753
+      ],
+      "objective_loss": 0.0005266203956045898,
+      "solver_reported_loss": 0.0005266203956045898,
+      "gradient": [
+        -3.365469402726723e-10,
+        -2.9173424348201502e-09
+      ],
+      "gradient_inf_norm": 2.9173424348201502e-09,
+      "projected_gradient": [
+        -3.365469402726723e-10,
+        -2.9173424348201502e-09
+      ],
+      "projected_gradient_inf_norm": 2.9173424348201502e-09,
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 5,
+      "function_evaluations": 6,
+      "gradient_evaluations": 6,
+      "finite_parameters_loss_gradient": true,
+      "a": 1.091955163821981,
+      "b": -0.010228661952013753,
+      "parameter_vector_order": [
+        "a",
+        "b"
+      ],
+      "nll_without_penalty": 0.0004410166188160302,
+      "penalty": 8.560377678855957e-05,
+      "min_raw_log_odds": -19.219227,
+      "max_raw_log_odds": 18.032885999999998,
+      "min_calibrated_log_odds": -20.996762829268857,
+      "max_calibrated_log_odds": 19.680874324361096,
+      "min_probability": 7.607146237580376e-10,
+      "max_probability": 0.9999999971640088,
+      "finite_scores_and_probabilities": true
+    },
+    "P3": {
+      "optimizer": "L-BFGS-B",
+      "jacobian": true,
+      "options": {
+        "gtol": 1e-09,
+        "ftol": 1e-13
+      },
+      "initial_parameter_vector": [
+        1.0,
+        0.0
+      ],
+      "initial_loss": 0.12189907152202376,
+      "initial_gradient": [
+        0.11981137946209428,
+        -0.021370574127312757
+      ],
+      "parameter_boundaries": [
+        {
+          "lower": 1e-08,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        },
+        {
+          "lower": null,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        }
+      ],
+      "boundary_hit": false,
+      "solution_vector": [
+        0.372595746113342,
+        0.45953779429853653
+      ],
+      "objective_loss": 0.05638128191854101,
+      "solver_reported_loss": 0.05638128191854101,
+      "gradient": [
+        -1.4385312090831048e-09,
+        3.8192729187591645e-10
+      ],
+      "gradient_inf_norm": 1.4385312090831048e-09,
+      "projected_gradient": [
+        -1.4385312090831048e-09,
+        3.8192729187591645e-10
+      ],
+      "projected_gradient_inf_norm": 1.4385312090831048e-09,
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 10,
+      "function_evaluations": 14,
+      "gradient_evaluations": 14,
+      "finite_parameters_loss_gradient": true,
+      "a": 0.372595746113342,
+      "b": 0.45953779429853653,
+      "parameter_vector_order": [
+        "a",
+        "b"
+      ],
+      "nll_without_penalty": 0.050333171096702635,
+      "penalty": 0.006048110821838381,
+      "min_raw_log_odds": -17.946312,
+      "max_raw_log_odds": 18.609013,
+      "min_calibrated_log_odds": -6.227181715324286,
+      "max_calibrated_log_odds": 7.393176877466417,
+      "min_probability": 0.0019711172248757713,
+      "max_probability": 0.999384940856099,
+      "finite_scores_and_probabilities": true
+    },
+    "P4": {
+      "optimizer": "L-BFGS-B",
+      "jacobian": true,
+      "options": {
+        "gtol": 1e-09,
+        "ftol": 1e-13
+      },
+      "initial_parameter_vector": [
+        1.0,
+        0.0
+      ],
+      "initial_loss": 0.027430510698440665,
+      "initial_gradient": [
+        0.013039268260955332,
+        0.01574415776191198
+      ],
+      "parameter_boundaries": [
+        {
+          "lower": 1e-08,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        },
+        {
+          "lower": null,
+          "upper": null,
+          "at_lower": false,
+          "at_upper": false
+        }
+      ],
+      "boundary_hit": false,
+      "solution_vector": [
+        0.6925586049330575,
+        -0.5779197039918004
+      ],
+      "objective_loss": 0.020664042051772448,
+      "solver_reported_loss": 0.020664042051772448,
+      "gradient": [
+        -5.693214129298685e-11,
+        -3.241188220592939e-11
+      ],
+      "gradient_inf_norm": 5.693214129298685e-11,
+      "projected_gradient": [
+        -5.693214129298685e-11,
+        -3.241188220592939e-11
+      ],
+      "projected_gradient_inf_norm": 5.693214129298685e-11,
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 8,
+      "function_evaluations": 9,
+      "gradient_evaluations": 9,
+      "finite_parameters_loss_gradient": true,
+      "a": 0.6925586049330575,
+      "b": -0.5779197039918004,
+      "parameter_vector_order": [
+        "a",
+        "b"
+      ],
+      "nll_without_penalty": 0.01637892809514567,
+      "penalty": 0.00428511395662678,
+      "min_raw_log_odds": -17.25428,
+      "max_raw_log_odds": 18.930069,
+      "min_calibrated_log_odds": -12.527519789916157,
+      "max_calibrated_log_odds": 12.53226247393472,
+      "min_probability": 3.625481628660632e-06,
+      "max_probability": 0.9999963916721135,
+      "finite_scores_and_probabilities": true
+    }
+  }
+}

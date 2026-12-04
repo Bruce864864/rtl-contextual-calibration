@@ -1,0 +1,17 @@
+\begin{table}[b]
+\centering
+\caption{Score transformations and the additional information required for each.}
+\label{tab:methods}
+\begin{tabular}{lll}
+\toprule
+Method & Score $s$ & Additional information\\
+\midrule
+M0 Raw & $d$ & None\\
+M1 Original CC & $d-\logit(q_{\mathrm{CF}})$ & Content-free references\\
+M2 Batch calibration & $d-\logit(\overline{\sigma(d)})$ & Unlabeled target batch\\
+M3 Prior matching & $d-\tau$ & Unlabeled target batch and assumed prior\\
+M4 Intercept & $d+b$ & Independent labeled calibration split\\
+M5 Regularized Platt & $ad+b$ & Independent labeled calibration split\\
+\bottomrule
+\end{tabular}
+\end{table}

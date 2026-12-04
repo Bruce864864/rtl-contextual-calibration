@@ -1,0 +1,25 @@
+name: Offline verification
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: sha256sum -c --quiet SHA256SUMS
+      - run: PYTHONPATH=src:scripts python -m unittest discover -s tests -v
+      - run: python scripts/reproduce_paper.py
