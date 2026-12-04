@@ -9,7 +9,7 @@ The author approved a public release of the numeric research archive under the a
 | Visibility | Public |
 | Original project code | MIT, limited to code the author can license |
 | Public data | Numeric candidate release with exact A/B scores, labels, predictions, analyses and provenance |
-| Manuscript | Released separately from the numeric records while course-specific conditions are checked |
+| Manuscript | Held private at the author's direction |
 
 The public corpus uses processed numeric tables, study metadata and provenance. Full provider responses and payloads, third-party RTL and testbenches, and private operations records remain outside the distribution. The original private archive verification script stays available. Source and license notices are tracked alongside the data manifest. [License scope](../LICENSE_SCOPE.md) · [Third-party notices](../THIRD_PARTY_NOTICES.md)
 
