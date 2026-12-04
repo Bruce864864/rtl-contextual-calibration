@@ -1,6 +1,6 @@
 # Publication review
 
-The author approved a public release of the numeric research archive under the authenticated personal GitHub account. Both the GitHub connector and the command-line identity check identified Bruce864864.
+The author approved a public release of the numeric research archive under the authenticated personal GitHub account. GitHub confirmed the repository owner and public visibility. [Repository](https://github.com/Bruce864864/rtl-contextual-calibration)
 
 | Decision | Approved value |
 | --- | --- |

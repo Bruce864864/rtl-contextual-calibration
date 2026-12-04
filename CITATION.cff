@@ -3,6 +3,7 @@ message: "If you use this repository, please cite the UCLA course research proje
 title: "Calibrate Before Review: Evaluating LLM Reliability and Calibration in RTL Bug Detection"
 type: software
 license: MIT
+repository-code: https://github.com/Bruce864864/rtl-contextual-calibration
 authors:
   - family-names: Li
     given-names: Yuyao
